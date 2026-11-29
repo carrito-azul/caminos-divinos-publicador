@@ -6,7 +6,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 5.017 reproducciones (medición 3h). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
-- **Línea base (Reels de 2026 antes del sistema, 43):** mediana 202 reproducciones, salto 63 %, 9.3 s de reproducción media; el mejor llegó a 3.412.
+- **Línea base (Reels de 2026 antes del sistema, 44):** mediana 208 reproducciones, salto 61 %, 9.8 s de reproducción media; el mejor llegó a 10.374.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
 ## Cada video
