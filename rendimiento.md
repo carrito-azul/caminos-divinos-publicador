@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-11-29 21:13 · Videos medidos: 19 · Con dato de 24 h: 18 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-11-29 22:45 · Videos medidos: 19 · Con dato de 24 h: 18 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 34.759 reproducciones (medición 24h). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -28,7 +28,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-19-manana-hablamos-parte-2` | 11-23 12:31 | cold_open_segunda_persona | 58 s | 1.352 | 32 % | 39 % | 1.8 | 14.2 | 1.360 vistas (72h) |
 | `2026-11-24-bambu` | 11-24 18:00 | historia_en_marcha | 48 s | 1.430 | 30 % | 43 % | 1.7 | 4.2 | 1.438 vistas (72h) |
 | `2026-11-24-cuida-a-los-que-amo` | 11-25 20:00 | oracion_primera_persona | 37 s | 1.241 | 38 % | 27 % | 0.9 | 12.0 | 1.246 vistas (72h) |
-| `2026-11-24-estoy-bien` | 11-26 22:31 | oracion_primera_persona | 38 s | 1.275 | 36 % | 20 % | 0.9 | 8.6 | 1.275 vistas (24h) |
+| `2026-11-24-estoy-bien` | 11-26 22:31 | oracion_primera_persona | 38 s | 1.275 | 36 % | 20 % | 0.9 | 8.6 | 1.307 vistas (72h) |
 | `2026-11-24-no-me-puedo-perdonar` | 11-27 18:01 | dialogo_queja | 27 s | 4.502 | 44 % | 36 % | 3.9 | 20.4 | 4.502 vistas (24h) |
 | `2026-11-24-personas-que-se-fueron` | 11-28 18:01 | contraste_pedi_recibi | 25 s | 34.759 | 39 % | 52 % | 12.4 | 13.2 | 34.759 vistas (24h) |
 | `2026-11-24-todos-avanzan` | 11-29 18:01 | dialogo_queja | 26 s | — | — | — | — | — | 1.399 vistas (3h) |
@@ -161,7 +161,7 @@ Sin datos todavía: reflexion.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (afirmacion_contraria), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-11-24-vas-tarde` prueba no_es_casualidad; `2026-11-26-agotado` prueba contradiccion_pero; `2026-11-26-amigo-que-fallo` prueba contradiccion_pero; `2026-11-26-familia-traiciono` prueba consecuencia_primero_pero; `2026-11-26-lloro-sabiendo` prueba lo_imposible_pero; `2026-11-26-puertas-cerradas` prueba contraste_pedi_recibi. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-11-24-vas-tarde` prueba no_es_casualidad; `2026-11-26-agotado` prueba contradiccion_pero; `2026-11-26-amigo-que-fallo` prueba contradiccion_pero; `2026-11-26-familia-traiciono` prueba consecuencia_primero_pero; `2026-11-26-lloro-sabiendo` prueba lo_imposible_pero; `2026-11-26-puertas-cerradas` prueba contraste_pedi_recibi; `2026-12-06-mi-papa` prueba contraste_pedi_recibi; `2026-12-06-prueba-se-fueron-b` prueba confesion_pero. No repitas esas pruebas.
 - **Esperando datos:** 2026-11-24-todos-avanzan (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
