@@ -26,6 +26,13 @@ CARRUSEL = "carrusel"        # franja especial: los carruseles van aparte de los
 CARRUSEL_DIAS, CARRUSEL_HORA = 2, (10, 0)   # el carrusel sale 2 dias despues de su Reel, a las 10:00
 MIN_DATOS_FRANJA = 3        # videos con dato de 24 h que necesita una franja para poder llamarse 'la mejor'
 MAX_POR_DIA = 1
+# 29 nov 2026: Reels de prueba (Instagram los muestra solo a quien no sigue la cuenta; con buen rendimiento pasan
+# solos a los seguidores). Van en su propio carril, como los carruseles: 1 al dia a las 15:00, aparte del Reel normal,
+# y no cuentan para aprender horarios. Se activan con "prueba": true en la ficha del video.
+PRUEBA = "prueba"
+PRUEBA_HORA = (15, 0)
+PRUEBA_MAX_DIA = 1
+APARTE = (CARRUSEL, PRUEBA)  # franjas que no son el Reel diario
 ANTICIPACION_MIN_HORAS = 1  # un video nuevo no se publica antes de 1 h
 MAX_INTENTOS = 3            # si Instagram falla, se reintenta en los ciclos siguientes (cada 15 min) hasta 3 veces
 ALERTA = "/tmp/caminos_alerta.txt"  # si existe al terminar, el workflow falla y GitHub manda un correo
@@ -127,7 +134,7 @@ def salio_a_tiempo(r):
 def rendimiento(filas):
     datos = {}
     for r in filas:
-        if r.get("views_24h") and r.get("franja") and r["franja"] != CARRUSEL and salio_a_tiempo(r) \
+        if r.get("views_24h") and r.get("franja") and r["franja"] not in APARTE and salio_a_tiempo(r) \
                 and r["carpeta"] not in excluidos():
             datos.setdefault(r["franja"], []).append(float(r["views_24h"]))
     return {k: sum(v) / len(v) for k, v in datos.items()}, {k: len(v) for k, v in datos.items()}
@@ -140,7 +147,7 @@ def elegir_hora(filas, desde, excluir=None):
     ocupados, horas_ocupadas = {}, []
     for r in filas:
         if (any(r is x for x in excluir) or r["estado"] not in ("pendiente", "publicado", "publicando")
-                or not r.get("fecha_hora") or r.get("franja") == CARRUSEL):
+                or not r.get("fecha_hora") or r.get("franja") in APARTE):
             continue
         ocupados[r["fecha_hora"][:10]] = ocupados.get(r["fecha_hora"][:10], 0) + 1
         horas_ocupadas.append(datetime.strptime(r["fecha_hora"], "%Y-%m-%d %H:%M"))
@@ -171,7 +178,7 @@ def elegir_hora(filas, desde, excluir=None):
     plan = dict(cuenta)
     for r in filas:
         if (not any(r is x for x in excluir) and r["estado"] in ("pendiente", "publicando", "publicado")
-                and r.get("franja") and r["franja"] != CARRUSEL and not r.get("views_24h")):
+                and r.get("franja") and r["franja"] not in APARTE and not r.get("views_24h")):
             plan[r["franja"]] = plan.get(r["franja"], 0) + 1
     confiables = {e: v for e, v in prom.items() if cuenta.get(e, 0) >= MIN_DATOS_FRANJA}
     if not confiables:
@@ -239,6 +246,32 @@ def hora_de_serie(filas, ficha):
     return t, prev.get("franja", ""), f"serie {serie}: parte {parte}, 24 h despues de la parte {parte - 1}"
 
 
+def es_prueba(ficha):
+    return bool((ficha or {}).get("prueba"))
+
+
+def ficha_de(carpeta, d=None):
+    if d and d.get("ficha"):
+        return d["ficha"]
+    ruta = os.path.join(FICHAS, f"{carpeta}.json")
+    return json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {}
+
+
+def hora_de_prueba(filas, ficha):
+    """Reel de prueba: 15:00 del primer dia libre (uno al dia), no antes de ficha['desde'] (AAAA-MM-DD) si la trae."""
+    t = ahora().replace(hour=PRUEBA_HORA[0], minute=PRUEBA_HORA[1], second=0, microsecond=0)
+    if ficha.get("desde"):
+        t = max(t, datetime.strptime(ficha["desde"], "%Y-%m-%d").replace(hour=PRUEBA_HORA[0], minute=PRUEBA_HORA[1]))
+    minimo = ahora() + timedelta(hours=ANTICIPACION_MIN_HORAS)
+    dias = {}
+    for r in filas:
+        if r.get("franja") == PRUEBA and r["estado"] in ("pendiente", "publicando", "publicado") and r.get("fecha_hora"):
+            dias[r["fecha_hora"][:10]] = dias.get(r["fecha_hora"][:10], 0) + 1
+    while t < minimo or dias.get(t.strftime("%Y-%m-%d"), 0) >= PRUEBA_MAX_DIA:
+        t += timedelta(days=1)
+    return t, PRUEBA, "reel de prueba: solo no seguidores, 15:00, uno al dia"
+
+
 def tomar_cola(filas):
     if not os.path.isdir(COLA):
         return False
@@ -261,8 +294,11 @@ def tomar_cola(filas):
                           "franja": CARRUSEL, "motivo_hora": f"carrusel: {CARRUSEL_DIAS} dias despues de su Reel"})
             log(f"Agendado carrusel {d['carpeta']} -> {t:%Y-%m-%d %H:%M}")
         elif not any(r["carpeta"] == d["carpeta"] for r in filas):
-            t, e, motivo = hora_de_serie(filas, d.get("ficha") or {}) or \
-                elegir_hora(filas, ahora() + timedelta(hours=ANTICIPACION_MIN_HORAS))
+            if es_prueba(d.get("ficha")):
+                t, e, motivo = hora_de_prueba(filas, d["ficha"])
+            else:
+                t, e, motivo = hora_de_serie(filas, d.get("ficha") or {}) or \
+                    elegir_hora(filas, ahora() + timedelta(hours=ANTICIPACION_MIN_HORAS))
             filas.append({"id": f"CD-{d['carpeta']}", "carpeta": d["carpeta"], "asset": d["asset"], "tema": d["tema"],
                           "gancho": d["ig"].splitlines()[0][:120], "aprobado": "Si", "estado": "pendiente",
                           "detectado": d.get("detectado", ""), "fecha_hora": t.strftime("%Y-%m-%d %H:%M"),
@@ -276,9 +312,14 @@ def tomar_cola(filas):
     return cambio
 
 
-def crear_contenedor(ig, url, caption, portada_url=None):
-    """Crea el contenedor del Reel y espera a que Instagram procese el video. Devuelve (id, estado)."""
+def crear_contenedor(ig, url, caption, portada_url=None, prueba=None):
+    """Crea el contenedor del Reel y espera a que Instagram procese el video. Devuelve (id, estado).
+    prueba: estrategia de graduacion de un Reel de prueba (SS_PERFORMANCE = pasa solo a seguidores si rinde bien;
+    MANUAL = Cesar decide en la app). Probado el 29 nov 2026: Instagram acepta el contenedor."""
     p = {"media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": "true"}
+    if prueba:
+        p["trial_params"] = json.dumps({"graduation_strategy": prueba})
+        del p["share_to_feed"]
     if portada_url:
         p["cover_url"] = portada_url  # la miniatura de CODE ART (flyer.jpg) como portada
     cont = meta("POST", f"{ig}/media", p)["id"]
@@ -328,13 +369,16 @@ def publicar(r):
         raise ErrorAPI(f"No esta el video {r['asset']} en GitHub")
     portada = asset_de(d.get("portada") or r["asset"].rsplit(".", 1)[0] + ".jpg")
     ig = ENV["IG_USER_ID"]
+    ficha = ficha_de(r["carpeta"], d)
+    prueba = (ficha.get("graduacion") or "SS_PERFORMANCE") if es_prueba(ficha) else None
     # Instagram descarga el video (y la portada) desde GitHub (via probada el 9 nov 2026)
     cont, st = crear_contenedor(ig, a["browser_download_url"], d["ig"],
-                                portada["browser_download_url"] if portada else None)
-    log(f"{r['carpeta']}: contenedor {cont} ({'con portada' if portada else 'sin portada'}): {st.get('status_code')}")
+                                portada["browser_download_url"] if portada else None, prueba)
+    log(f"{r['carpeta']}: contenedor {cont} ({'con portada' if portada else 'sin portada'}"
+        f"{', de prueba' if prueba else ''}): {st.get('status_code')}")
     if st.get("status_code") != "FINISHED" and portada:
         log(f"{r['carpeta']}: fallo con portada ({st.get('status')}); se reintenta sin portada")
-        cont, st = crear_contenedor(ig, a["browser_download_url"], d["ig"])
+        cont, st = crear_contenedor(ig, a["browser_download_url"], d["ig"], prueba=prueba)
     if st.get("status_code") != "FINISHED":
         raise ErrorAPI(f"Instagram rechazo el video: {st.get('status')}")
     mid = meta("POST", f"{ig}/media_publish", {"creation_id": cont})["id"]
@@ -342,6 +386,16 @@ def publicar(r):
     r.update(estado="publicado", ig_media_id=mid, permalink=link, publicado_real=ahora().strftime("%Y-%m-%d %H:%M"))
     log(f"PUBLICADO {r['carpeta']}: {link}")
     borrar_assets(r, a, portada)
+
+
+def va_a_youtube(r):
+    """Los Reels de prueba no van a YouTube (suelen ser variantes de un video que ya esta alli), salvo que su
+    ficha diga "youtube": true."""
+    if r.get("franja") == CARRUSEL:
+        return False
+    if r.get("franja") == PRUEBA:
+        return bool(ficha_de(r["carpeta"]).get("youtube"))
+    return True
 
 
 def borrar_assets(r, a=None, portada=None):
@@ -356,7 +410,7 @@ def borrar_assets(r, a=None, portada=None):
         except Exception as e:
             log(f"No se pudieron borrar las imagenes del carrusel {r['carpeta']}: {e}")
         return
-    if YT_SUBIDA_ACTIVA and not r.get("yt_video_id"):
+    if YT_SUBIDA_ACTIVA and va_a_youtube(r) and not r.get("yt_video_id"):
         return
     if a is None:
         a = asset_de(r["asset"])
@@ -523,7 +577,7 @@ def mover(r, t, e, motivo):
 def replanificar(filas):
     """Vuelve a decidir la hora de lo pendiente, en orden. Cada uno respeta a los ya decididos y a los fijos;
     las partes 2+ de una serie van 24 h despues de su parte anterior, en cuanto esa se decide."""
-    pend = sorted([r for r in filas if r["estado"] == "pendiente" and r.get("franja") != CARRUSEL
+    pend = sorted([r for r in filas if r["estado"] == "pendiente" and r.get("franja") not in APARTE
                    and not es_fijo(r)], key=lambda r: r["fecha_hora"])
     # 22 nov 2026: una parte 2+ cuya parte anterior ya salio (o no se replanifica) queda donde esta y ocupa su dia;
     # antes quedaba "por decidir", no contaba como ocupada y otro video tomo su mismo dia.
@@ -765,7 +819,7 @@ def subir_shorts_pendientes(filas):
     if not YT_SUBIDA_ACTIVA:
         return False
     for r in filas:
-        if (r["estado"] == "pendiente" and not r.get("yt_video_id") and r.get("franja") != CARRUSEL
+        if (r["estado"] == "pendiente" and not r.get("yt_video_id") and va_a_youtube(r)
                 and r.get("aprobado", "").lower() in ("si", "sí")):
             try:
                 subir_short(r)
