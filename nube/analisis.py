@@ -181,7 +181,8 @@ def construir():
         d, du, f = v["d24"], v["dult"], v["ficha"]
         fuera = "" if _a_tiempo(v["cal"]) else " ⚠"
         ap = " ≈" if v["aprox24"] else ""
-        L.append(f"| `{v['carpeta']}` | {(v['cal'].get('publicado_real') or v['cal'].get('fecha_hora', ''))[5:]}{fuera} | "
+        prueba = " 🧪" if v["cal"].get("franja") == "prueba" else ""
+        L.append(f"| `{v['carpeta']}`{prueba} | {(v['cal'].get('publicado_real') or v['cal'].get('fecha_hora', ''))[5:]}{fuera} | "
                  f"{f.get('gancho_tipo', '—')} | {_f(_num(f.get('duracion_s')), ' s')} | {_f(d.get('views'))}{ap} | "
                  f"{_f(d.get('skip'), ' %')} | {_f(d.get('retencion'), ' %')} | {_f(d.get('comp_1000'), '', 1)} | "
                  f"{_f(d.get('guard_1000'), '', 1)} | {_f(du.get('views'))} vistas ({v['ultimo'] or '—'}) |")
@@ -189,7 +190,8 @@ def construir():
         L.append("| (todavía no hay videos medidos) | | | | | | | | | |")
     L.append("")
     L.append("⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. "
-             "≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema).")
+             "≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). "
+             "🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).")
     # --- Semaforo de 3 puertas (hipotesis del creador y del asistente, 14 nov 2026)
     def luz(x, verde, amarillo, menor_mejor=False):
         if x is None:
