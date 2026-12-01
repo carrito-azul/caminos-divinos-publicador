@@ -43,7 +43,7 @@ DESFASE_MAX_MIN = 45        # si salio mas tarde que esto respecto a su franja, 
 COLS = ["id", "fecha_hora", "carpeta", "asset", "tema", "gancho", "aprobado", "estado", "ig_media_id", "permalink",
         "detectado", "franja", "motivo_hora", "publicado_real", "views_24h", "reach_24h", "skip_24h", "watch_24h_s",
         "yt_video_id", "yt_estado", "intentos"]
-ENV = {k: os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "IG_USER_ID", "GRAPH_VERSION", "GH_TOKEN", "GH_REPO",
+ENV = {k: os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "FB_PAGE_ID", "IG_USER_ID", "GRAPH_VERSION", "GH_TOKEN", "GH_REPO",
                                           "GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "YT_REFRESH_TOKEN")}
 HIST_YT = os.path.join(RAIZ, "historico_youtube.csv")
 # Se pone en True cuando YouTube apruebe la auditoria (antes, todo lo subido por API queda privado para siempre)
@@ -1028,6 +1028,12 @@ def registrar_seguidores():
         w.writerow([ahora().strftime("%Y-%m-%d %H:%M"), n])
 
 
+def mensajes_directos():
+    """Mensajes directos de Instagram: contesta los sencillos y apunta el resto (nube/mensajes.py, 1 dic 2026)."""
+    from mensajes import revisar_mensajes
+    revisar_mensajes(meta, http, ENV, log, alerta)
+
+
 def main():
     if os.path.exists(ALERTA):
         os.remove(ALERTA)
@@ -1038,7 +1044,7 @@ def main():
                 guardar_cal(filas)
         except Exception as e:
             log(f"ERROR en {paso.__name__}: {type(e).__name__}: {e}")
-    for diario in (subir_anteriores, registrar_seguidores, metricas_diarias, metricas_youtube, escribir_rendimiento):
+    for diario in (mensajes_directos, subir_anteriores, registrar_seguidores, metricas_diarias, metricas_youtube, escribir_rendimiento):
         try:
             diario()
         except Exception as e:
