@@ -649,6 +649,20 @@ def arreglo_24nov(filas):
     return True
 
 
+ARREGLO_04DIC = os.path.join(RAIZ, "arreglos", "2026-12-04-franjas-tarde.done")
+
+
+def arreglo_04dic(filas):
+    """Una sola vez: con las franjas nuevas (18-20 h) se recolocan los pendientes que quedaron a las 07:00, 12:30 o 22:30."""
+    if os.path.exists(ARREGLO_04DIC):
+        return False
+    replanificar(filas)
+    os.makedirs(os.path.dirname(ARREGLO_04DIC), exist_ok=True)
+    open(ARREGLO_04DIC, "w").write(ahora().strftime("%Y-%m-%d %H:%M") + "\n")
+    log("Arreglo: pendientes recolocados en las franjas de la tarde-noche (18-20 h)")
+    return True
+
+
 def metricas_diarias():
     hoy = ahora().strftime("%Y-%m-%d")
     if ahora().hour < 6:
@@ -1040,7 +1054,7 @@ def main():
     if os.path.exists(ALERTA):
         os.remove(ALERTA)
     filas = leer_cal()
-    for paso in (arreglo_19nov, arreglo_24nov, tomar_cola, subir_shorts_pendientes, publicar_vencidos, medir_hitos, comentar_shorts, poner_miniaturas):
+    for paso in (arreglo_19nov, arreglo_24nov, arreglo_04dic, tomar_cola, subir_shorts_pendientes, publicar_vencidos, medir_hitos, comentar_shorts, poner_miniaturas):
         try:
             if paso(filas):
                 guardar_cal(filas)
