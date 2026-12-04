@@ -19,7 +19,9 @@ CAL, HIST, LOG, COLA = (os.path.join(RAIZ, n) for n in ("calendario.csv", "histo
 MED, FICHAS, REND = (os.path.join(RAIZ, n) for n in ("mediciones.csv", "fichas", "rendimiento.md"))
 
 # ---------- Configuracion ----------
-FRANJAS = [(7, 0), (12, 30), (18, 0), (20, 0), (22, 30)]   # franjas que se prueban (hora Colombia)
+# 4 dic 2026 (Cesar: «Sí, ajústalas»): solo la tarde-noche, dentro del pico de seguidores conectados (14-21 h Colombia).
+# Con 23 Reels, la hora movía ~400 vistas; 07:00 y 12:30 quedaban fuera del pico (12:30 era la más floja).
+FRANJAS = [(18, 0), (19, 0), (20, 0)]   # franjas que se prueban (hora Colombia)
 EXPLORACION = 0.25          # 1 de cada 4 veces prueba otra franja distinta a la mejor
 SEPARACION_MIN_HORAS = 14   # minimo entre publicaciones (14 h deja llegar a cualquier franja al dia siguiente)
 CARRUSEL = "carrusel"        # franja especial: los carruseles van aparte de los Reels y no cuentan para horarios
