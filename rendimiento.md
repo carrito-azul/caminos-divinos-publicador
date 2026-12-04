@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-03 22:45 · Videos medidos: 23 · Con dato de 24 h: 22 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-04 18:15 · Videos medidos: 23 · Con dato de 24 h: 23 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 46.386 reproducciones (medición 72h). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -29,13 +29,13 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-24-bambu` | 11-24 18:00 | historia_en_marcha | 48 s | 1.430 | 30 % | 43 % | 1.7 | 4.2 | 1.469 vistas (7d) |
 | `2026-11-24-cuida-a-los-que-amo` | 11-25 20:00 | oracion_primera_persona | 37 s | 1.241 | 38 % | 27 % | 0.9 | 12.0 | 1.273 vistas (7d) |
 | `2026-11-24-estoy-bien` | 11-26 22:31 | oracion_primera_persona | 38 s | 1.275 | 36 % | 20 % | 0.9 | 8.6 | 1.324 vistas (7d) |
-| `2026-11-24-no-me-puedo-perdonar` | 11-27 18:01 | dialogo_queja | 27 s | 4.502 | 44 % | 36 % | 3.9 | 20.4 | 4.898 vistas (72h) |
+| `2026-11-24-no-me-puedo-perdonar` | 11-27 18:01 | dialogo_queja | 27 s | 4.502 | 44 % | 36 % | 3.9 | 20.4 | 5.144 vistas (7d) |
 | `2026-11-24-personas-que-se-fueron` | 11-28 18:01 | contraste_pedi_recibi | 25 s | 34.759 | 39 % | 52 % | 12.4 | 13.2 | 46.386 vistas (72h) |
 | `2026-11-24-todos-avanzan` | 11-29 18:01 | dialogo_queja | 26 s | 1.446 | 51 % | 31 % | 3.3 | 6.5 | 1.449 vistas (72h) |
 | `2026-11-24-vas-tarde` | 11-30 18:01 | no_es_casualidad | 35 s | 2.141 | 36 % | 38 % | 9.9 | 19.1 | 2.366 vistas (72h) |
-| `2026-11-26-agotado` | 12-01 18:01 | contradiccion_pero | 42 s | 1.544 | 46 % | 62 % | 9.5 | 22.2 | 1.544 vistas (24h) |
+| `2026-11-26-agotado` | 12-01 18:01 | contradiccion_pero | 42 s | 1.544 | 46 % | 62 % | 9.5 | 22.2 | 1.601 vistas (72h) |
 | `2026-11-26-amigo-que-fallo` | 12-02 18:01 | contradiccion_pero | 46 s | 1.781 | 38 % | 26 % | 4.1 | 4.8 | 1.781 vistas (24h) |
-| `2026-11-26-familia-traiciono` | 12-03 18:01 | consecuencia_primero_pero | 47 s | — | — | — | — | — | 782 vistas (3h) |
+| `2026-11-26-familia-traiciono` | 12-03 18:01 | consecuencia_primero_pero | 47 s | 1.232 | 42 % | 29 % | 0.9 | 2.8 | 1.232 vistas (24h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -69,6 +69,7 @@ Hipótesis (14 nov 2026, con 5 videos): para llegar lejos un video tiene que pas
 | `2026-11-24-vas-tarde` | 🟡 36 % | 🟡 38 % | 🟢 9.9 | 2.141 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-11-26-agotado` | 🔴 46 % | 🟢 62 % | 🟢 9.5 | 1.544 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-11-26-amigo-que-fallo` | 🟡 38 % | 🔴 26 % | 🟡 4.1 | 1.781 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
+| `2026-11-26-familia-traiciono` | 🔴 42 % | 🔴 29 % | 🔴 0.9 | 1.232 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 
 ## Carruseles
 
@@ -101,6 +102,7 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 | historia | 1 | 1.339 | 39 % | 27 % | 0.0 | pista (1 video) |
 | dato_impactante | 1 | 368 | 41 % | 35 % | 13.4 | pista (1 video) |
 | contradiccion_pero | 2 | 1.662 | 42 % | 44 % | 6.8 | pista |
+| consecuencia_primero_pero | 1 | 1.232 | 42 % | 29 % | 0.9 | pista (1 video) |
 | dialogo_queja | 2 | 2.974 | 48 % | 34 % | 3.6 | pista |
 
 Sin datos todavía: afirmacion_contraria, promesa.
@@ -110,7 +112,7 @@ Sin datos todavía: afirmacion_contraria, promesa.
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
 | curiosidad | 1 | 1.368 | 23 % | 72 % | 0.0 | pista (1 video) |
-| esperanza | 2 | 1.578 | 34 % | 46 % | 3.6 | pista |
+| esperanza | 3 | 1.462 | 37 % | 41 % | 2.7 | tendencia |
 | identificacion | 10 | 1.335 | 37 % | 28 % | 5.2 | regla |
 | alivio | 9 | 5.603 | 37 % | 39 % | 7.4 | tendencia |
 
@@ -121,7 +123,7 @@ Sin datos todavía: afirmacion_contraria, promesa.
 | psicologia_cotidiana | 2 | 1.566 | 29 % | 50 % | 2.4 | pista |
 | proposito | 3 | 1.731 | 30 % | 39 % | 4.8 | tendencia |
 | emociones | 7 | 1.440 | 35 % | 35 % | 7.3 | tendencia |
-| relaciones | 3 | 12.626 | 39 % | 35 % | 5.5 | tendencia |
+| relaciones | 4 | 9.778 | 40 % | 34 % | 4.3 | tendencia |
 | habitos | 2 | 911 | 40 % | 33 % | 12.2 | pista |
 | fe | 5 | 2.038 | 42 % | 33 % | 2.9 | tendencia |
 
@@ -131,9 +133,9 @@ Sin datos todavía: afirmacion_contraria, promesa.
 |---|---|---|---|---|---|---|
 | pregunta | 4 | 1.232 | 32 % | 44 % | 5.0 | tendencia |
 | llamado_seguir | 3 | 1.282 | 36 % | 23 % | 2.1 | tendencia |
-| llamado_guardar | 3 | 1.344 | 36 % | 31 % | 6.1 | tendencia |
 | llamado_comentar | 2 | 1.258 | 37 % | 24 % | 0.9 | pista |
 | llamado_enviar | 10 | 5.297 | 38 % | 41 % | 7.9 | regla |
+| llamado_guardar | 4 | 1.316 | 38 % | 30 % | 4.8 | tendencia |
 
 Sin datos todavía: reflexion.
 
@@ -142,7 +144,7 @@ Sin datos todavía: reflexion.
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
 | con relato bíblico | 5 | 1.551 | 32 % | 34 % | 9.4 | tendencia |
-| sin relato | 17 | 3.561 | 37 % | 37 % | 4.6 | regla |
+| sin relato | 18 | 3.432 | 38 % | 36 % | 4.4 | regla |
 
 **Estilo visual**
 
@@ -150,7 +152,7 @@ Sin datos todavía: reflexion.
 |---|---|---|---|---|---|---|
 | silueta en oscuridad + cartas | 1 | 1.368 | 23 % | 72 % | 0.0 | pista (1 video) |
 | silueta + metáforas luminosas | 1 | 1.764 | 34 % | 27 % | 4.7 | pista (1 video) |
-| personajes 2D en escenarios cotidianos | 20 | 3.258 | 37 % | 35 % | 6.0 | regla |
+| personajes 2D en escenarios cotidianos | 21 | 3.162 | 37 % | 35 % | 5.8 | regla |
 
 **Duración**
 
@@ -158,7 +160,7 @@ Sin datos todavía: reflexion.
 |---|---|---|---|---|---|---|
 | 50-60 s | 7 | 1.370 | 34 % | 35 % | 4.0 | tendencia |
 | más de 60 s | 1 | 1.764 | 34 % | 27 % | 4.7 | pista (1 video) |
-| 40-50 s | 7 | 1.407 | 35 % | 39 % | 8.0 | tendencia |
+| 40-50 s | 8 | 1.385 | 36 % | 38 % | 7.1 | tendencia |
 | menos de 40 s | 7 | 6.727 | 40 % | 36 % | 5.3 | tendencia |
 
 **Tema universal (pruebas que pasa, de 4)**
@@ -172,7 +174,6 @@ Sin datos todavía: reflexion.
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (afirmacion_contraria), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
 - **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-11-26-lloro-sabiendo` prueba lo_imposible_pero; `2026-11-26-puertas-cerradas` prueba contraste_pedi_recibi; `2026-12-06-mi-papa` prueba contraste_pedi_recibi; `2026-12-06-prueba-se-fueron-b` prueba confesion_pero; `2026-12-07-nadie-me-escribe` prueba dialogo_jesus_pero; `2026-12-07-prueba-se-fueron-dialogo` prueba dialogo_jesus_pero; `2026-12-08-perdonar-no-es-volver` prueba contraste_pero_tu; `2026-12-08-prueba-todos-avanzan` prueba contraste_pedi_recibi; `2026-12-09-amigo-de-antes` prueba consecuencia_primero_pero; `2026-12-09-prueba-estoy-bien` prueba confesion_pero; `2026-12-10-cuidar-a-todos` prueba pregunta_dialogo_pero; `2026-12-10-prueba-me-devolvio-a-mi` prueba contraste_pedi_recibi; `2026-12-11-persona-correcta` prueba contraste_pedi_recibi; `2026-12-12-mama-tuvo-miedo` prueba secreto_tu_pero. No repitas esas pruebas.
-- **Esperando datos:** 2026-11-26-familia-traiciono (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
