@@ -2,10 +2,10 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-04 22:15 · Videos medidos: 24 · Con dato de 24 h: 23 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-05 18:15 · Videos medidos: 24 · Con dato de 24 h: 23 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
-- **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 46.386 reproducciones (medición 72h). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
+- **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 50.615 reproducciones (medición 7d). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
 - **Línea base (Reels de 2026 antes del sistema, 50):** mediana 325 reproducciones, salto 51 %, 11.1 s de reproducción media; el mejor llegó a 50.113.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
@@ -30,11 +30,11 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-24-cuida-a-los-que-amo` | 11-25 20:00 | oracion_primera_persona | 37 s | 1.241 | 38 % | 27 % | 0.9 | 12.0 | 1.273 vistas (7d) |
 | `2026-11-24-estoy-bien` | 11-26 22:31 | oracion_primera_persona | 38 s | 1.275 | 36 % | 20 % | 0.9 | 8.6 | 1.324 vistas (7d) |
 | `2026-11-24-no-me-puedo-perdonar` | 11-27 18:01 | dialogo_queja | 27 s | 4.502 | 44 % | 36 % | 3.9 | 20.4 | 5.144 vistas (7d) |
-| `2026-11-24-personas-que-se-fueron` | 11-28 18:01 | contraste_pedi_recibi | 25 s | 34.759 | 39 % | 52 % | 12.4 | 13.2 | 46.386 vistas (72h) |
+| `2026-11-24-personas-que-se-fueron` | 11-28 18:01 | contraste_pedi_recibi | 25 s | 34.759 | 39 % | 52 % | 12.4 | 13.2 | 50.615 vistas (7d) |
 | `2026-11-24-todos-avanzan` | 11-29 18:01 | dialogo_queja | 26 s | 1.446 | 51 % | 31 % | 3.3 | 6.5 | 1.449 vistas (72h) |
 | `2026-11-24-vas-tarde` | 11-30 18:01 | no_es_casualidad | 35 s | 2.141 | 36 % | 38 % | 9.9 | 19.1 | 2.366 vistas (72h) |
 | `2026-11-26-agotado` | 12-01 18:01 | contradiccion_pero | 42 s | 1.544 | 46 % | 62 % | 9.5 | 22.2 | 1.601 vistas (72h) |
-| `2026-11-26-amigo-que-fallo` | 12-02 18:01 | contradiccion_pero | 46 s | 1.781 | 38 % | 26 % | 4.1 | 4.8 | 1.781 vistas (24h) |
+| `2026-11-26-amigo-que-fallo` | 12-02 18:01 | contradiccion_pero | 46 s | 1.781 | 38 % | 26 % | 4.1 | 4.8 | 1.807 vistas (72h) |
 | `2026-11-26-familia-traiciono` | 12-03 18:01 | consecuencia_primero_pero | 47 s | 1.232 | 42 % | 29 % | 0.9 | 2.8 | 1.232 vistas (24h) |
 | `2026-11-26-lloro-sabiendo` | 12-04 19:01 | lo_imposible_pero | 43 s | — | — | — | — | — | 1.324 vistas (3h) |
 
