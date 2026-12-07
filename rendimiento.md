@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-07 18:00 · Videos medidos: 28 · Con dato de 24 h: 27 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-07 18:15 · Videos medidos: 28 · Con dato de 24 h: 27 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 50.615 reproducciones (medición 7d). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -32,7 +32,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-24-no-me-puedo-perdonar` | 11-27 18:01 | dialogo_queja | 27 s | 4.502 | 44 % | 36 % | 3.9 | 20.4 | 5.144 vistas (7d) |
 | `2026-11-24-personas-que-se-fueron` | 11-28 18:01 | contraste_pedi_recibi | 25 s | 34.759 | 39 % | 52 % | 12.4 | 13.2 | 50.615 vistas (7d) |
 | `2026-11-24-todos-avanzan` | 11-29 18:01 | dialogo_queja | 26 s | 1.446 | 51 % | 31 % | 3.3 | 6.5 | 1.466 vistas (7d) |
-| `2026-11-24-vas-tarde` | 11-30 18:01 | no_es_casualidad | 35 s | 2.141 | 36 % | 38 % | 9.9 | 19.1 | 2.366 vistas (72h) |
+| `2026-11-24-vas-tarde` | 11-30 18:01 | no_es_casualidad | 35 s | 2.141 | 36 % | 38 % | 9.9 | 19.1 | 2.438 vistas (7d) |
 | `2026-11-26-agotado` | 12-01 18:01 | contradiccion_pero | 42 s | 1.544 | 46 % | 62 % | 9.5 | 22.2 | 1.601 vistas (72h) |
 | `2026-11-26-amigo-que-fallo` | 12-02 18:01 | contradiccion_pero | 46 s | 1.781 | 38 % | 26 % | 4.1 | 4.8 | 1.807 vistas (72h) |
 | `2026-11-26-familia-traiciono` | 12-03 18:01 | consecuencia_primero_pero | 47 s | 1.232 | 42 % | 29 % | 0.9 | 2.8 | 1.248 vistas (72h) |
@@ -40,7 +40,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-26-puertas-cerradas` | 12-05 19:02 | contraste_pedi_recibi | 36 s | 12.754 | 41 % | 48 % | 13.2 | 23.0 | 12.754 vistas (24h) |
 | `2026-12-06-prueba-se-fueron-b` 🧪 | 12-06 15:01 | confesion_pero | 24 s | 1.435 | 44 % | 40 % | 5.9 | 2.5 | 1.435 vistas (24h) |
 | `2026-12-06-mi-papa` | 12-06 18:00 | contraste_pedi_recibi | 29 s | 1.548 | 38 % | 32 % | 3.8 | 8.4 | 1.548 vistas (24h) |
-| `2026-12-07-prueba-se-fueron-dialogo` 🧪 | 12-07 15:01 | dialogo_jesus_pero | 26 s | — | — | — | — | — | 965 vistas (1h) |
+| `2026-12-07-prueba-se-fueron-dialogo` 🧪 | 12-07 15:01 | dialogo_jesus_pero | 26 s | — | — | — | — | — | 1.364 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
