@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-09 15:01 · Videos medidos: 32 · Con dato de 24 h: 30 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-09 16:15 · Videos medidos: 32 · Con dato de 24 h: 30 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 50.615 reproducciones (medición 7d). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -44,7 +44,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-07-nadie-me-escribe` | 12-07 19:01 | dialogo_jesus_pero | 25 s | 1.594 | 54 % | 35 % | 3.9 | 11.0 | 1.594 vistas (24h) |
 | `2026-12-08-prueba-todos-avanzan` 🧪 | 12-08 15:01 | contraste_pedi_recibi | 26 s | 1.630 | 43 % | 40 % | 9.2 | 5.7 | 1.630 vistas (24h) |
 | `2026-12-08-perdonar-no-es-volver` | 12-08 19:01 | contraste_pero_tu | 29 s | — | — | — | — | — | 1.267 vistas (3h) |
-| `2026-12-09-prueba-estoy-bien` 🧪 | 12-09 15:01 | confesion_pero | 37 s | — | — | — | — | — | — vistas (—) |
+| `2026-12-09-prueba-estoy-bien` 🧪 | 12-09 15:01 | confesion_pero | 37 s | — | — | — | — | — | 313 vistas (1h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
