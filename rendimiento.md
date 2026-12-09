@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-09 16:15 · Videos medidos: 32 · Con dato de 24 h: 30 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-09 18:00 · Videos medidos: 32 · Con dato de 24 h: 30 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 50.615 reproducciones (medición 7d). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -39,7 +39,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-26-lloro-sabiendo` | 12-04 19:01 | lo_imposible_pero | 43 s | 1.415 | 44 % | 28 % | 1.7 | 5.1 | 1.458 vistas (72h) |
 | `2026-11-26-puertas-cerradas` | 12-05 19:02 | contraste_pedi_recibi | 36 s | 12.754 | 41 % | 48 % | 13.2 | 23.0 | 17.357 vistas (72h) |
 | `2026-12-06-prueba-se-fueron-b` 🧪 | 12-06 15:01 | confesion_pero | 24 s | 1.435 | 44 % | 40 % | 5.9 | 2.5 | 1.444 vistas (72h) |
-| `2026-12-06-mi-papa` | 12-06 18:00 | contraste_pedi_recibi | 29 s | 1.548 | 38 % | 32 % | 3.8 | 8.4 | 1.548 vistas (24h) |
+| `2026-12-06-mi-papa` | 12-06 18:00 | contraste_pedi_recibi | 29 s | 1.548 | 38 % | 32 % | 3.8 | 8.4 | 1.562 vistas (72h) |
 | `2026-12-07-prueba-se-fueron-dialogo` 🧪 | 12-07 15:01 | dialogo_jesus_pero | 26 s | 1.405 | 47 % | 39 % | 10.0 | 12.4 | 1.405 vistas (24h) |
 | `2026-12-07-nadie-me-escribe` | 12-07 19:01 | dialogo_jesus_pero | 25 s | 1.594 | 54 % | 35 % | 3.9 | 11.0 | 1.594 vistas (24h) |
 | `2026-12-08-prueba-todos-avanzan` 🧪 | 12-08 15:01 | contraste_pedi_recibi | 26 s | 1.630 | 43 % | 40 % | 9.2 | 5.7 | 1.630 vistas (24h) |
