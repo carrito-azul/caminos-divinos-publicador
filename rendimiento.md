@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-11 15:15 · Videos medidos: 35 · Con dato de 24 h: 34 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-11 15:15 · Videos medidos: 36 · Con dato de 24 h: 34 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 50.615 reproducciones (medición 7d). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -48,6 +48,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-09-amigo-de-antes` | 12-09 19:01 | consecuencia_primero_pero | 33 s | 1.705 | 39 % | 34 % | 6.1 | 10.8 | 1.705 vistas (24h) |
 | `2026-12-10-prueba-me-devolvio-a-mi` 🧪 | 12-10 15:01 | contraste_pedi_recibi | 29 s | 1.400 | 43 % | 31 % | 0.8 | 9.9 | 1.400 vistas (24h) |
 | `2026-12-10-cuidar-a-todos` | 12-10 20:01 | pregunta_dialogo_pero | 25 s | — | — | — | — | — | 1.424 vistas (3h) |
+| `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -205,8 +206,8 @@ Sin datos todavía: reflexion.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (afirmacion_contraria), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-06-paciencia` prueba contraste_pedi_recibi; `2026-12-06-prueba-paciencia-nadie` prueba nadie_te_dice; `2026-12-11-persona-correcta` prueba contraste_pedi_recibi; `2026-12-12-mama-tuvo-miedo` prueba secreto_tu_pero. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-10-cuidar-a-todos (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-06-paciencia` prueba contraste_pedi_recibi; `2026-12-06-prueba-paciencia-nadie` prueba nadie_te_dice; `2026-12-12-mama-tuvo-miedo` prueba secreto_tu_pero. No repitas esas pruebas.
+- **Esperando datos:** 2026-12-10-cuidar-a-todos, 2026-12-11-persona-correcta (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
