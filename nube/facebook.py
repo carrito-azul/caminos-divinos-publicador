@@ -10,7 +10,7 @@
 import csv, json, os, time, urllib.request
 from datetime import datetime, timedelta
 
-MODO = "uno"
+MODO = "todo"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRO = os.path.join(RAIZ, "facebook.csv")
 COLS = ["carpeta", "fb_video_id", "estado", "intentos", "tipo", "fecha", "detalle"]
