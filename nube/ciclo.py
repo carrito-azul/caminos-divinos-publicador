@@ -417,6 +417,10 @@ def borrar_assets(r, a=None, portada=None):
     if a is None:
         a = asset_de(r["asset"])
         portada = asset_de(r["asset"].rsplit(".", 1)[0] + ".jpg")
+    from facebook import va_a_facebook
+    if a and va_a_facebook(r):  # el original espera a Facebook con otro nombre; alli se borra
+        github("PATCH", f"/releases/assets/{a['id']}", {"name": "fb-" + a["name"]})
+        a = None
     for x in (a, portada):
         if x:
             github("DELETE", f"/releases/assets/{x['id']}")
@@ -1050,6 +1054,12 @@ def mensajes_directos():
     revisar_mensajes(meta, http, ENV, log, alerta)
 
 
+def facebook_pagina():
+    """Los mismos Reels en la pagina de Facebook (nube/facebook.py, 11 dic 2026; apagado mientras MODO = "")."""
+    from facebook import publicar_facebook
+    publicar_facebook(leer_cal(), meta, http, ENV, log, alerta, ahora(), asset_de, github)
+
+
 def main():
     if os.path.exists(ALERTA):
         os.remove(ALERTA)
@@ -1060,7 +1070,7 @@ def main():
                 guardar_cal(filas)
         except Exception as e:
             log(f"ERROR en {paso.__name__}: {type(e).__name__}: {e}")
-    for diario in (mensajes_directos, subir_anteriores, registrar_seguidores, metricas_diarias, metricas_youtube, escribir_rendimiento):
+    for diario in (mensajes_directos, facebook_pagina, subir_anteriores, registrar_seguidores, metricas_diarias, metricas_youtube, escribir_rendimiento):
         try:
             diario()
         except Exception as e:
