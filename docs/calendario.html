@@ -90,7 +90,8 @@
 <main>
   <div class="leyenda"><span><span class="chip publicado">IG ✓</span> publicado</span>
     <span><span class="chip pendiente">YT ⏳</span> programado</span><span><span class="chip error">IG ⚠</span> error</span>
-    <span><span class="chip nada">YT –</span> no subido a YouTube</span><span>IG = Instagram · YT = YouTube</span></div>
+    <span><span class="chip nada">YT –</span> no está en esa red</span><span><span class="chip pendiente">FB ⏳</span> en cola</span>
+    <span>IG = Instagram · YT = YouTube · FB = Facebook</span></div>
   <div class="seccion">Próximos en salir</div>
   <div class="proximos" id="proximos"></div>
 
@@ -123,9 +124,13 @@
 <script>
 const CSV = "https://raw.githubusercontent.com/carrito-azul/caminos-divinos-publicador/main/calendario.csv";
 const CSV_YT = "https://raw.githubusercontent.com/carrito-azul/caminos-divinos-publicador/main/yt_anteriores.csv";
+const CSV_FB = "https://raw.githubusercontent.com/carrito-azul/caminos-divinos-publicador/main/facebook.csv";
+// Los que no van a Facebook (la misma lista EXCLUIR de nube/facebook.py)
+const FB_NO = new Set(["2026-11-08-persiguiendo","2026-11-15-no-es-pereza","2026-11-17-no-es-pereza-completo",
+  "2026-11-19-manana-hablamos-parte-1","2026-11-19-manana-hablamos-parte-2"]);
 const DIAS = ["lun","mar","mié","jue","vie","sáb","dom"];
 const ESTADOS = {pendiente:"programado", publicando:"programado", publicado:"publicado", error:"error"};
-let reels = [], vista = new Date();
+let fbListo = false, reels = [], vista = new Date();
 
 function parseCSV(t){
   const filas=[]; let f=[], c="", q=false;
@@ -159,10 +164,21 @@ const ytEstado = r => {
   if (r.yt_video_id) return (new Date() >= (r._yt || r._f)) ? "publicado" : "programado";
   return "sin subir";
 };
-const ICONO = {programado:"⏳", publicado:"✓", error:"⚠", "sin subir":"–"};
-const badge = (red, e) => { if (!e) return ""; const cls = e==="programado"?"pendiente":(e==="sin subir"?"nada":e);
-  return `<span class="chip ${cls}" title="${red==="IG"?"Instagram":"YouTube"}: ${e}">${red} ${ICONO[e]||""}</span>`; };
-const chip = r => badge("IG", igEstado(r)) + badge("YT", ytEstado(r));
+const fbEstado = r => {
+  if (r.franja==="carrusel") return null;
+  const e = (r._fb||{}).estado;
+  if (e==="publicado" || e==="error") return e;
+  if (e) return "en proceso";
+  if (!fbListo) return null;                                    // no se pudo leer facebook.csv: mejor nada que un dato falso
+  if (r.franja==="prueba" || FB_NO.has(r.carpeta)) return "no va";
+  if (r.estado==="publicado") return r.ig_media_id ? "en cola" : "no va";
+  return igEstado(r)==="error" ? "no va" : "programado";         // sale poco después que en Instagram
+};
+const ICONO = {"en cola":"⏳", "en proceso":"⏳", "no va":"–", programado:"⏳", publicado:"✓", error:"⚠", "sin subir":"–"};
+const REDES = {IG:"Instagram", YT:"YouTube", FB:"Facebook"};
+const badge = (red, e) => { if (!e) return ""; const cls = ICONO[e]==="⏳"?"pendiente":(ICONO[e]==="–"?"nada":e);
+  return `<span class="chip ${cls}" title="${REDES[red]}: ${e}">${red} ${ICONO[e]||""}</span>`; };
+const chip = r => badge("IG", igEstado(r)) + badge("YT", ytEstado(r)) + badge("FB", fbEstado(r));
 const esc = s => (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num = n => Number(n).toLocaleString("es-CO");
 
@@ -178,6 +194,9 @@ function abrir(i){
   if (r.permalink) enlaces.push(`<a href="${r.permalink}" target="_blank" rel="noopener">Ver en Instagram ↗</a>`);
   if (r.yt_video_id) enlaces.push(`<a href="https://youtube.com/shorts/${r.yt_video_id}" target="_blank" rel="noopener">Ver en YouTube ↗</a>`);
   if (r._yt) enlaces.push(`<span>YouTube: ${diaLargo(r._yt)} · ${hora(r._yt)}</span>`);
+  const fb=fbEstado(r);
+  if (fb==="publicado" && r._fb.fb_video_id) enlaces.push(`<a href="https://www.facebook.com/reel/${r._fb.fb_video_id}" target="_blank" rel="noopener">Ver en Facebook ↗</a>`);
+  else if (fb==="en cola") enlaces.push("<span>Facebook: en cola (sale uno anterior al día)</span>");
   detLink.innerHTML=enlaces.join(" &nbsp;·&nbsp; ");
   det.showModal();
 }
@@ -227,10 +246,13 @@ hoyBtn.onclick=()=>{vista=new Date();pintar()};
 
 // Shorts de Reels anteriores (los sube la PC escalonados; su fecha de YouTube es distinta a la de Instagram)
 const ytPrevio = fetch(CSV_YT+"?t="+Date.now()).then(r=>r.ok?r.text():"").then(t=>t?parseCSV(t):[]).catch(()=>[]);
+const fbReg = fetch(CSV_FB+"?t="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{fbListo=true;return parseCSV(t)}).catch(()=>[]);
 const aFecha = s => { const [d,h]=s.split(" "); const [y,m,dd]=d.split("-").map(Number); const [hh,mm]=h.split(":").map(Number); return new Date(y,m-1,dd,hh,mm); };
-Promise.all([fetch(CSV+"?t="+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}), ytPrevio]).then(([t, yt])=>{
+Promise.all([fetch(CSV+"?t="+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}), ytPrevio, fbReg]).then(([t, yt, fb])=>{
+  const enFb = Object.fromEntries(fb.map(f=>[f.carpeta,f]));
   const previos = Object.fromEntries(yt.filter(y=>y.yt_video_id).map(y=>[y.carpeta,y]));
   reels=parseCSV(t).filter(r=>r.fecha_hora).map(r=>{
+    r._fb = enFb[r.carpeta];
     const p = !r.yt_video_id && previos[r.carpeta];
     return p ? {...r, yt_video_id:p.yt_video_id, _yt:aFecha(p.publicar_en), _f:fecha(r)} : {...r,_f:fecha(r)};
   }).sort((a,b)=>a._f-b._f);
