@@ -9,6 +9,8 @@ Reglas (para no meter la pata en nombre de Cesar):
   largos, temas delicados o de negocio NO se contestan: se apuntan para Cesar.
 - Algo grave (suicidio, autolesión, violencia, abuso): nunca plantilla; se apunta como URGENTE y se manda alerta
   (el ciclo falla a propósito y GitHub le escribe un correo a Cesar).
+- El repositorio y sus registros son PÚBLICOS: nunca se escribe ahí quién escribió ni qué dijo (12 dic 2026). Para
+  contestar, los mensajes se leen directo de Instagram por la API.
 """
 import json, os, re, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -79,7 +81,7 @@ def revisar_mensajes(meta, http, env, log, alerta):
             v = env.get("GRAPH_VERSION") or "v25.0"
             http("POST", f"https://graph.facebook.com/{v}/{env['FB_PAGE_ID']}/messages?" + urllib.parse.urlencode({"access_token": env["FB_PAGE_TOKEN"]}),
                  json.dumps({"recipient": {"id": ult["from"]["id"]}, "message": {"text": resp}}).encode(), {"Content-Type": "application/json"})
-            log(f"DM respondido @{quien}: «{texto[:60]}» -> «{resp}»")
+            log("DM respondido con plantilla")
         else:
             grave = bool(GRAVE.search(texto))
             local = cuando.astimezone(timezone(timedelta(hours=-5)))
@@ -89,11 +91,11 @@ def revisar_mensajes(meta, http, env, log, alerta):
                     f.write("# Mensajes directos por responder\n\nLos apunta la nube: son los que no se contestan con plantilla. "
                             "Pídele al asistente «responde los mensajes pendientes». Instagram solo deja responder por la API "
                             "dentro de las 24 h del último mensaje (hora de Colombia).\n\n")
-                f.write(f"- {'URGENTE · ' if grave else ''}{local:%Y-%m-%d %H:%M} · @{quien}: «{texto[:300]}» "
+                f.write(f"- {'URGENTE · ' if grave else ''}{local:%Y-%m-%d %H:%M} · un mensaje por leer en Instagram "
                         f"(responder antes de {local + timedelta(hours=24):%d/%m %H:%M})\n")
-            log(f"DM apuntado para Cesar @{quien}: «{texto[:60]}»")
+            log("DM apuntado para Cesar")
             if grave:
-                alerta(f"Mensaje URGENTE de @{quien} en Instagram: «{texto[:200]}». Respóndele tú cuanto antes.")
+                alerta("Hay un mensaje URGENTE en Instagram. Ábrelo y respóndele tú cuanto antes.")
         for m in nuevos:
             hechos.add(m["id"])
         cambio = True
