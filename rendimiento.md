@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-11 15:15 · Videos medidos: 36 · Con dato de 24 h: 34 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-11 19:03 · Videos medidos: 36 · Con dato de 24 h: 34 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 50.615 reproducciones (medición 7d). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -36,19 +36,19 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-26-agotado` | 12-01 18:01 | contradiccion_pero | 42 s | 1.544 | 46 % | 62 % | 9.5 | 22.2 | 1.668 vistas (7d) |
 | `2026-11-26-amigo-que-fallo` | 12-02 18:01 | contradiccion_pero | 46 s | 1.781 | 38 % | 26 % | 4.1 | 4.8 | 1.845 vistas (7d) |
 | `2026-11-26-familia-traiciono` | 12-03 18:01 | consecuencia_primero_pero | 47 s | 1.232 | 42 % | 29 % | 0.9 | 2.8 | 1.265 vistas (7d) |
-| `2026-11-26-lloro-sabiendo` | 12-04 19:01 | lo_imposible_pero | 43 s | 1.415 | 44 % | 28 % | 1.7 | 5.1 | 1.458 vistas (72h) |
+| `2026-11-26-lloro-sabiendo` | 12-04 19:01 | lo_imposible_pero | 43 s | 1.415 | 44 % | 28 % | 1.7 | 5.1 | 1.472 vistas (7d) |
 | `2026-11-26-puertas-cerradas` | 12-05 19:02 | contraste_pedi_recibi | 36 s | 12.754 | 41 % | 48 % | 13.2 | 23.0 | 17.357 vistas (72h) |
 | `2026-12-06-prueba-se-fueron-b` 🧪 | 12-06 15:01 | confesion_pero | 24 s | 1.435 | 44 % | 40 % | 5.9 | 2.5 | 1.444 vistas (72h) |
 | `2026-12-06-mi-papa` | 12-06 18:00 | contraste_pedi_recibi | 29 s | 1.548 | 38 % | 32 % | 3.8 | 8.4 | 1.562 vistas (72h) |
 | `2026-12-07-prueba-se-fueron-dialogo` 🧪 | 12-07 15:01 | dialogo_jesus_pero | 26 s | 1.405 | 47 % | 39 % | 10.0 | 12.4 | 1.411 vistas (72h) |
 | `2026-12-07-nadie-me-escribe` | 12-07 19:01 | dialogo_jesus_pero | 25 s | 1.594 | 54 % | 35 % | 3.9 | 11.0 | 1.623 vistas (72h) |
 | `2026-12-08-prueba-todos-avanzan` 🧪 | 12-08 15:01 | contraste_pedi_recibi | 26 s | 1.630 | 43 % | 40 % | 9.2 | 5.7 | 1.642 vistas (72h) |
-| `2026-12-08-perdonar-no-es-volver` | 12-08 19:01 | contraste_pero_tu | 29 s | 1.345 | 40 % | 35 % | 3.5 | 9.6 | 1.345 vistas (24h) |
+| `2026-12-08-perdonar-no-es-volver` | 12-08 19:01 | contraste_pero_tu | 29 s | 1.345 | 40 % | 35 % | 3.5 | 9.6 | 1.354 vistas (72h) |
 | `2026-12-09-prueba-estoy-bien` 🧪 | 12-09 15:01 | confesion_pero | 37 s | 1.200 | 41 % | 24 % | 0.0 | 11.5 | 1.200 vistas (24h) |
 | `2026-12-09-amigo-de-antes` | 12-09 19:01 | consecuencia_primero_pero | 33 s | 1.705 | 39 % | 34 % | 6.1 | 10.8 | 1.705 vistas (24h) |
 | `2026-12-10-prueba-me-devolvio-a-mi` 🧪 | 12-10 15:01 | contraste_pedi_recibi | 29 s | 1.400 | 43 % | 31 % | 0.8 | 9.9 | 1.400 vistas (24h) |
 | `2026-12-10-cuidar-a-todos` | 12-10 20:01 | pregunta_dialogo_pero | 25 s | — | — | — | — | — | 1.424 vistas (3h) |
-| `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | — | — | — | — | — | — vistas (—) |
+| `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | — | — | — | — | — | 231 vistas (1h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
