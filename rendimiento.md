@@ -215,7 +215,7 @@ Sin datos todavía: reflexion.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (afirmacion_contraria), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-14-le-pedi-todo-el-camino` prueba contraste_pedi_recibi. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-14-le-pedi-todo-el-camino` prueba contraste_pedi_recibi; `2026-12-14-le-pedi-una-navidad-perfecta` prueba contraste_pedi_recibi. No repitas esas pruebas.
 - **Esperando datos:** 2026-12-06-paciencia, 2026-12-06-prueba-paciencia-nadie (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
