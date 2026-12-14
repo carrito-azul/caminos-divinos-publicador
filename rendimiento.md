@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-13 18:01 · Videos medidos: 39 · Con dato de 24 h: 37 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-13 19:15 · Videos medidos: 39 · Con dato de 24 h: 37 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-24-personas-que-se-fueron` con 50.615 reproducciones (medición 7d). Gancho: «Le pedí a Dios que me rodeara de buena gente… y algunas personas se fueron.».
@@ -51,7 +51,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | 1.684 | 42 % | 39 % | 8.7 | 5.8 | 1.684 vistas (24h) |
 | `2026-12-12-mama-tuvo-miedo` | 12-12 18:01 | secreto_tu_pero | 29 s | 1.640 | 42 % | 31 % | 3.6 | 7.9 | 1.640 vistas (24h) |
 | `2026-12-06-prueba-paciencia-nadie` 🧪 | 12-13 15:01 | nadie_te_dice | 26 s | — | — | — | — | — | 1.253 vistas (3h) |
-| `2026-12-06-paciencia` | 12-13 18:01 | contraste_pedi_recibi | 24 s | — | — | — | — | — | — vistas (—) |
+| `2026-12-06-paciencia` | 12-13 18:01 | contraste_pedi_recibi | 24 s | — | — | — | — | — | 1.261 vistas (1h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
