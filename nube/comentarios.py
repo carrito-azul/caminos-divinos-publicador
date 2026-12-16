@@ -16,10 +16,19 @@ PRUEBA = os.environ.get("SOLO_PRUEBA") == "1"
 
 GRAVE = re.compile(r"suicid|matarme|me quiero morir|quiero morir|no quiero vivir|quitarme la vida|hacerme da[ñn]o|cortarme|autolesi|"
                    r"me pega|me golpea|abus|violencia|violaci|amenaz", re.I)
-# Para Cesar: preguntas, negocio, perdidas y enfermedades, criticas
-NO_AUTO = re.compile(r"\?|precio|cu[aá]nto|cobra|vend|compra|colabora|promo|publicidad|negocio|contrat|link|enlace|whatsapp|"
+# Para Cesar: negocio, perdidas y enfermedades, criticas. Las preguntas tambien (salvo las retoricas de IDENTIFICADO)
+NO_AUTO = re.compile(r"precio|cu[aá]nto|cobra|vend|compra|colabora|promo|publicidad|negocio|contrat|link|enlace|whatsapp|"
                      r"muri[oó]|muerte|falleci|hospital|c[aá]ncer|divorc|"
                      r"mentira|fals[oa]|basura|estafa|cag|mierda|idiota|est[uú]pid|adoctrin|religi[oó]n|secta", re.I)
+BROMA = re.compile(r"c[aá]mara|esp[ií]a|brujer", re.I)
+IDENTIFICADO = re.compile(r"c[aá]mara|esp[ií]a|brujer|espec[ií]fic|certer|personal|proyect|soy yo|muy yo|es yo|mi vida|mi historia|"
+                          r"qui[eé]n te (cont|dijo)|c[oó]mo (lo )?(sabe|supi)|sabes? todo|de m[ií]\b|me le[ií]|me describ|justo (a m[ií]|lo que)|"
+                          r"me lleg|me identific|as[ií] (mismo|estoy|me)|tal cual|literal|exact|igualit|me cont[eé]", re.I)
+FUERZA = re.compile(r"aqu[ií] sigo|me levant|levantad|super[eé]|sobreviv|sal[ií] adelante|sigo (en )?pie|no me rend|lo logr|superar", re.I)
+ALEGRIA = re.compile(r"mejor a[ñn]o|mejores a[ñn]os|feliz|felicidad|bendecid|maravillos|buen a[ñn]o", re.I)
+ESPERANZA = re.compile(r"2027|pr[oó]ximo a[ñn]o|a[ñn]o nuevo|conf[ií]o|esperanza|ser[aá] mejor|vendr[aá]", re.I)
+FE = re.compile(r"\bdios\b|jes[uú]s|cristo|se[ñn]or\b|\bfe\b|gloria a", re.I)
+RISA = re.compile(r"(ja){2,}|jsj|ajj|(je){2,}|\bxd\b|😂|🤣", re.I)
 ORACION = re.compile(r"\b(ora|oren|orar|oración|oracion|oraciones|reza|recen)\b.*\b(por|para)\b|pido (una )?oraci", re.I)
 DOLOR = re.compile(r"triste|trizte|duele|doli[oó]|dolor|llor|\bsol[oa]\b|depres|ansiedad|dif[ií]cil|cansad|enferm|separ|😢|😭|💔|🥺", re.I)
 AMEN = re.compile(r"\bam[eé]n\b", re.I)
@@ -28,20 +37,43 @@ SIGUIENTE = re.compile(r"siguiente|parte 2|segunda parte|cap[ií]tulo|contin[uú
 LETRAS = re.compile(r"[A-Za-zÁÉÍÓÚáéíóúÑñ]")
 
 RESPUESTAS = {
-    "emoji": ["🤍", "🙏🤍", "🤍🙌", "🫂🤍"],
-    "amen": ["Amén 🙏🤍", "Amén 🤍 Gracias por estar aquí.", "Amén 🙏 Que así sea."],
-    "oracion": ["Oramos contigo 🙏 Que Dios cuide a los tuyos donde nuestras manos no llegan. 🤍",
-                "Nos unimos en oración 🙏 Que Dios te dé paz. 🤍"],
+    "emoji": ["🤍", "🙏🤍", "🤍🙌", "🫂🤍", "🙌🤍", "✨🤍", "🤗🤍", "🙏✨"],
+    "amen": ["Amén 🙏🤍", "Amén 🤍 Gracias por estar aquí.", "Amén 🙏 Que así sea.", "Amén y amén 🙌",
+             "Amén 🤍 Que Dios lo cumpla en tu vida.", "Así sea 🙏✨", "Amén 🙏 Recibido con fe.", "Amén 🤍 Dios te acompañe hoy."],
+    "oracion": ["Oramos contigo 🙏 Que Dios cuide a los tuyos donde nuestras manos no llegan. 🤍", "Nos unimos en oración 🙏 Que Dios te dé paz. 🤍",
+                "Ya estamos orando contigo 🙏 No estás cargando esto sin compañía.", "Lo ponemos en las manos de Dios 🤍🙏",
+                "Cuenta con nuestra oración 🙏 Que Dios responda a su tiempo. 🤍", "Oramos hoy por esa intención 🤍 Que Dios les dé fuerza. 🙏"],
     "dolor": ["Te abrazamos 🤍 Oramos por ti 🙏", "No tienes que llevarlo sin compañía 🤍 Oramos por ti 🙏",
-              "Que Dios vaya sanando esa herida poco a poco 🤍🙏"],
-    "gracias": ["Gracias a ti por estar aquí 🤍", "¡Qué alegría leerte! Que Dios te bendiga 🤍🙌"],
-    "siguiente": ["¡Gracias por seguirnos! 🤍 Pronto llega más."],
-    "otro": ["Gracias por estar aquí 🤍", "Gracias por compartirlo 🤍🙏"],
+              "Que Dios vaya sanando esa herida poco a poco 🤍🙏", "Sentimos que haya dolido tanto 🫂 Dios vio cada lágrima.",
+              "Lo que sientes importa 🤍 Que hoy Dios te regale un poco de descanso. 🙏", "Un abrazo grande 🫂 No tienes que poder con todo hoy.",
+              "Que Dios esté muy cerca de ti en estos días 🤍🙏", "Llorar también es parte de sanar 🤍 Dios no te suelta."],
+    "broma": ["Sin cámaras 😄 Es que muchos hemos pasado por lo mismo. 🤍", "No te estábamos espiando 😅 A veces el mensaje llega justo a quien lo necesita. 🤍",
+              "No fue brujería 😄 Somos muchos sintiendo lo mismo. 🤍", "Ni cámaras ni magia 😄 Es que le pasa a mucha gente. 🤍",
+              "Prometemos que no hay cámaras 😅🤍", "Jaja a muchos nos pasó igual 😄 Por eso llega tan directo. 🤍"],
+    "identificado": ["Si te llegó, era para ti 🤍", "Parece que este llevaba tu nombre 🤍🙏", "Dios sí conoce tu historia completa 🤍 Y sigue contigo en ella.",
+                     "Qué bueno que te llegó 🤍 Que te deje un poco de paz. 🙏", "Somos muchos viéndonos ahí 🫂 No te pasa solo a ti.",
+                     "Cuando un mensaje toca así, vale la pena guardarlo 🤍", "Te leemos 🤍 Y ojalá te quedes con esto: aquí sigues. 🙌",
+                     "Ojalá te haya abrazado un poco 🫂🤍"],
+    "fuerza": ["¡Y aquí sigues! 🙌 Eso ya dice muchísimo. 🤍", "Qué fuerza 🤍 Dios ha estado sosteniéndote. 🙏", "Levantarse también es un milagro ✨🙌",
+               "Eso es valentía 🤍 Sigue adelante, paso a paso.", "Nos alegra leer eso 🙌 Lo que viene te encuentra más fuerte."],
+    "alegria": ["¡Qué alegría leer eso! 🤍🙌", "Cómo nos gusta saberlo ✨ Que sigan las bendiciones. 🙏", "¡Gloria a Dios por eso! 🙌🤍",
+                "Disfrútalo mucho 🤍 Y gracias por compartir la buena noticia.", "Que lo que viene sea igual de bonito ✨🙏"],
+    "esperanza": ["Que así sea 🙏 Lo que viene puede traer mucho bien. 🤍", "Con fe en lo que viene ✨🙏", "Dios ya está en ese mañana 🤍",
+                  "Nos quedamos con tu esperanza 🙌 Que se cumpla. 🙏", "Un paso a la vez 🤍 Que llegue lo bueno."],
+    "fe": ["Así es 🤍 Dios no se ha ido. 🙏", "Qué bonito tener esa fe 🙌🤍", "Gloria a Dios 🙌✨", "Él sabe el momento de cada cosa 🤍🙏",
+           "Que esa confianza te acompañe siempre 🤍", "Dios es fiel 🙏 Gracias por recordarlo aquí."],
+    "risa": ["Jaja te entendemos 😄🤍", "😂 Toca reír para no llorar, ¿no? 🤍", "Jaja nos pasa a muchos 😄🙌", "😄 Gracias por sacarnos una sonrisa.",
+             "Jaja que también te deje algo bonito 🤍"],
+    "gracias": ["Gracias a ti por estar aquí 🤍", "¡Qué alegría leerte! Que Dios te bendiga 🤍🙌", "Con mucho cariño 🤍 Que Dios te bendiga. 🙏",
+                "Gracias a ti, de corazón 🫂🤍", "Bendiciones para ti también 🙏✨", "Qué bonito leer eso 🤍 Gracias."],
+    "siguiente": ["¡Gracias por seguirnos! 🤍 Pronto llega más.", "Vienen más pronto 🙌 Quédate por aquí. 🤍", "¡Claro! Atentos a lo que viene ✨🤍"],
+    "otro": ["Gracias por estar aquí 🤍", "Gracias por compartirlo 🤍🙏", "Te leemos 🤍", "Qué bueno tenerte por aquí 🙌",
+             "Que tengas un día en paz 🤍🙏", "Un abrazo para ti 🫂", "Dios te acompañe 🙏🤍", "Gracias por comentar ✨🤍"],
 }
 
 
-def decidir(texto):
-    """Devuelve (categoria, respuesta). Respuesta None = se deja para Cesar."""
+def decidir(texto, usadas=()):
+    """Devuelve (categoria, respuesta). Respuesta None = se deja para Cesar. usadas: respuestas ya puestas, para no repetir."""
     t = (texto or "").strip()
     if GRAVE.search(t):
         return "grave", None
@@ -49,19 +81,34 @@ def decidir(texto):
         cat = "oracion"
     elif NO_AUTO.search(t) or len(t) > 90:
         return "cesar", None
+    elif IDENTIFICADO.search(t):
+        cat = "broma" if BROMA.search(t) and not DOLOR.search(t) else "identificado"
+    elif "?" in t:
+        return "cesar", None
     elif not LETRAS.search(re.sub(r"@[\w.]+", "", t)):
-        cat = "dolor" if DOLOR.search(t) else "emoji"
+        cat = "dolor" if DOLOR.search(t) else "risa" if RISA.search(t) else "emoji"
+    elif FUERZA.search(t):
+        cat = "fuerza"
     elif DOLOR.search(t):
         cat = "dolor"
+    elif RISA.search(t):
+        cat = "risa"
     elif AMEN.search(t):
         cat = "amen"
     elif SIGUIENTE.search(t):
         cat = "siguiente"
+    elif ALEGRIA.search(t):
+        cat = "alegria"
+    elif ESPERANZA.search(t):
+        cat = "esperanza"
     elif GRACIAS.search(t):
         cat = "gracias"
+    elif FE.search(t):
+        cat = "fe"
     else:
         cat = "otro"
-    return cat, random.choice(RESPUESTAS[cat])
+    libres = [r for r in RESPUESTAS[cat] if r not in usadas]
+    return cat, random.choice(libres or RESPUESTAS[cat])
 
 
 def pedir(url, datos=None, headers=None):
@@ -78,14 +125,14 @@ def reciente(fecha):
     return datetime.now(timezone.utc) - f
 
 
-def atender(red, pendientes, publicar):
+def atender(red, pendientes, publicar, usadas):
     """pendientes: [(id, texto, fecha)]. Devuelve (hechos, para_cesar, graves_nuevos)."""
     hechos = cesar = graves = 0
     for cid, texto, fecha in pendientes:
         edad = reciente(fecha)
         if edad > timedelta(days=DIAS):
             continue
-        cat, resp = decidir(texto)
+        cat, resp = decidir(texto, usadas)
         if resp is None:
             cesar += 1
             if cat == "grave" and edad < timedelta(minutes=45):
@@ -97,6 +144,7 @@ def atender(red, pendientes, publicar):
             print(f"[prueba] {red}: {cat} -> {resp}")
         else:
             publicar(cid, resp)
+        usadas.add(resp)
         hechos += 1
     print(f"{red}: respondidos {hechos}, para Cesar {cesar}")
     return graves
@@ -106,12 +154,13 @@ def instagram(env):
     base = f"https://graph.facebook.com/{env.get('GRAPH_VERSION') or 'v25.0'}"
     token = env["FB_PAGE_TOKEN"]
     q = urllib.parse.urlencode({"access_token": token, "limit": 30,
-                                "fields": "comments.limit(50){id,text,username,timestamp,replies{username}}"})
-    pendientes = []
+                                "fields": "comments.limit(50){id,text,username,timestamp,replies{username,text}}"})
+    pendientes, usadas = [], set()
     for m in pedir(f"{base}/{env['IG_USER_ID']}/media?{q}").get("data", []):
         com = m.get("comments", {}).get("data", [])
         mios = [c.get("text", "") for c in com if c.get("username") == YO]
         for c in com:
+            usadas.update(r.get("text", "") for r in c.get("replies", {}).get("data", []) if r.get("username") == YO)
             quien = c.get("username")
             if not quien or quien == YO:
                 continue
@@ -124,7 +173,7 @@ def instagram(env):
     def publicar(cid, texto):
         pedir(f"{base}/{cid}/replies", urllib.parse.urlencode({"message": texto, "access_token": token}).encode())
 
-    return atender("Instagram", pendientes, publicar)
+    return atender("Instagram", pendientes, publicar, usadas)
 
 
 def youtube(env):
@@ -135,12 +184,14 @@ def youtube(env):
     canal = pedir(api + "channels?part=id&mine=true", headers=auth)["items"][0]["id"]
     q = urllib.parse.urlencode({"part": "snippet,replies", "allThreadsRelatedToChannelId": canal,
                                 "order": "time", "maxResults": 100})
-    pendientes = []
+    pendientes, usadas = [], set()
     for h in pedir(api + "commentThreads?" + q, headers=auth).get("items", []):
         top = h["snippet"]["topLevelComment"]["snippet"]
         respuestas = h.get("replies", {}).get("comments", [])
         if top.get("authorChannelId", {}).get("value") == canal:
             continue
+        usadas.update(r["snippet"].get("textOriginal", "") for r in respuestas
+                      if r["snippet"].get("authorChannelId", {}).get("value") == canal)
         if any(r["snippet"].get("authorChannelId", {}).get("value") == canal for r in respuestas):
             continue
         pendientes.append((h["id"], top.get("textOriginal", ""), re.sub(r"\.\d+", "", top["publishedAt"])))
@@ -149,7 +200,7 @@ def youtube(env):
         pedir(api + "comments?part=snippet", json.dumps({"snippet": {"parentId": cid, "textOriginal": texto}}).encode(),
               dict(auth, **{"Content-Type": "application/json"}))
 
-    return atender("YouTube", pendientes, publicar)
+    return atender("YouTube", pendientes, publicar, usadas)
 
 
 def main(env):
