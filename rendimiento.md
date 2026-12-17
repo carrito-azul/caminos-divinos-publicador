@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-16 18:02 · Videos medidos: 42 · Con dato de 24 h: 41 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-16 19:15 · Videos medidos: 42 · Con dato de 24 h: 41 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 154.744 reproducciones (medición 24h). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -45,7 +45,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-08-prueba-todos-avanzan` 🧪 | 12-08 15:01 | contraste_pedi_recibi | 26 s | 1.630 | 43 % | 40 % | 9.2 | 5.7 | 1.644 vistas (7d) |
 | `2026-12-08-perdonar-no-es-volver` | 12-08 19:01 | contraste_pero_tu | 29 s | 1.345 | 40 % | 35 % | 3.5 | 9.6 | 1.366 vistas (7d) |
 | `2026-12-09-prueba-estoy-bien` 🧪 | 12-09 15:01 | confesion_pero | 37 s | 1.200 | 41 % | 24 % | 0.0 | 11.5 | 1.206 vistas (7d) |
-| `2026-12-09-amigo-de-antes` | 12-09 19:01 | consecuencia_primero_pero | 33 s | 1.705 | 39 % | 34 % | 6.1 | 10.8 | 1.769 vistas (72h) |
+| `2026-12-09-amigo-de-antes` | 12-09 19:01 | consecuencia_primero_pero | 33 s | 1.705 | 39 % | 34 % | 6.1 | 10.8 | 1.832 vistas (7d) |
 | `2026-12-10-prueba-me-devolvio-a-mi` 🧪 | 12-10 15:01 | contraste_pedi_recibi | 29 s | 1.400 | 43 % | 31 % | 0.8 | 9.9 | 1.407 vistas (72h) |
 | `2026-12-10-cuidar-a-todos` | 12-10 20:01 | pregunta_dialogo_pero | 25 s | 1.465 | 42 % | 39 % | 41.7 | 16.7 | 1.485 vistas (72h) |
 | `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | 1.684 | 42 % | 39 % | 8.7 | 5.8 | 1.744 vistas (72h) |
@@ -54,7 +54,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-06-paciencia` | 12-13 18:01 | contraste_pedi_recibi | 24 s | 1.476 | 51 % | 35 % | 12.9 | 7.3 | 1.526 vistas (72h) |
 | `2026-12-14-le-pedi-todo-el-camino` | 12-14 18:02 | contraste_pedi_recibi | 29 s | 1.398 | 38 % | 42 % | 6.0 | 11.1 | 1.398 vistas (24h) |
 | `2026-12-14-este-ano-te-dolio` | 12-15 18:02 | no_es_casualidad | 31 s | 154.744 | 32 % | 51 % | 21.9 | 21.8 | 154.744 vistas (24h) |
-| `2026-12-15-nadie-me-elige` | 12-16 18:02 | le_pedi_pero | 27 s | — | — | — | — | — | — vistas (—) |
+| `2026-12-15-nadie-me-elige` | 12-16 18:02 | le_pedi_pero | 27 s | — | — | — | — | — | 1.433 vistas (1h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
