@@ -23,8 +23,8 @@ NO_AUTO = re.compile(r"precio|cu[aá]nto|cobra|vend|compra|colabora|promo|public
 BROMA = re.compile(r"c[aá]mara|esp[ií]a|brujer", re.I)
 IDENTIFICADO = re.compile(r"c[aá]mara|esp[ií]a|brujer|espec[ií]fic|certer|personal|proyect|soy yo|muy yo|es yo|mi vida|mi historia|"
                           r"qui[eé]n te (cont|dijo)|c[oó]mo (lo )?(sabe|supi)|sabes? todo|de m[ií]\b|me le[ií]|me describ|justo (a m[ií]|lo que)|"
-                          r"me lleg|me identific|as[ií] (mismo|estoy|me)|tal cual|literal|exact|igualit|me cont[eé]", re.I)
-FUERZA = re.compile(r"aqu[ií] sigo|me levant|levantad|super[eé]|sobreviv|sal[ií] adelante|sigo (en )?pie|no me rend|lo logr|superar", re.I)
+                          r"me lleg|me identific|as[ií] (mismo|estoy|me)|tal cual|literal|exact|igualit|me cont[eé]|lo mismo|somos (varios|muchos)|fechas?\b|meses|se[ñn]al|coincid|atin[oó]|me conoces|qui[eé]n eres|seguimiento|me escuch|te lo cont|me hablas|me habl[oó]", re.I)
+FUERZA = re.compile(r"aqu[ií] sigo|me levant|levantad|super[eé]|sobreviv|sal[ií] adelante|de pie|se logr|lo logr|sigo (en )?pie|no me rend|lo logr|superar", re.I)
 ALEGRIA = re.compile(r"mejor a[ñn]o|mejores a[ñn]os|feliz|felicidad|bendecid|maravillos|buen a[ñn]o", re.I)
 ESPERANZA = re.compile(r"2027|pr[oó]ximo a[ñn]o|a[ñn]o nuevo|conf[ií]o|esperanza|ser[aá] mejor|vendr[aá]", re.I)
 FE = re.compile(r"\bdios\b|jes[uú]s|cristo|se[ñn]or\b|\bfe\b|gloria a", re.I)
