@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-17 19:15 · Videos medidos: 43 · Con dato de 24 h: 42 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-17 20:15 · Videos medidos: 43 · Con dato de 24 h: 42 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 154.744 reproducciones (medición 24h). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -47,7 +47,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-09-prueba-estoy-bien` 🧪 | 12-09 15:01 | confesion_pero | 37 s | 1.200 | 41 % | 24 % | 0.0 | 11.5 | 1.206 vistas (7d) |
 | `2026-12-09-amigo-de-antes` | 12-09 19:01 | consecuencia_primero_pero | 33 s | 1.705 | 39 % | 34 % | 6.1 | 10.8 | 1.832 vistas (7d) |
 | `2026-12-10-prueba-me-devolvio-a-mi` 🧪 | 12-10 15:01 | contraste_pedi_recibi | 29 s | 1.400 | 43 % | 31 % | 0.8 | 9.9 | 1.410 vistas (7d) |
-| `2026-12-10-cuidar-a-todos` | 12-10 20:01 | pregunta_dialogo_pero | 25 s | 1.465 | 42 % | 39 % | 41.7 | 16.7 | 1.485 vistas (72h) |
+| `2026-12-10-cuidar-a-todos` | 12-10 20:01 | pregunta_dialogo_pero | 25 s | 1.465 | 42 % | 39 % | 41.7 | 16.7 | 1.557 vistas (7d) |
 | `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | 1.684 | 42 % | 39 % | 8.7 | 5.8 | 1.744 vistas (72h) |
 | `2026-12-12-mama-tuvo-miedo` | 12-12 18:01 | secreto_tu_pero | 29 s | 1.640 | 42 % | 31 % | 3.6 | 7.9 | 1.668 vistas (72h) |
 | `2026-12-06-prueba-paciencia-nadie` 🧪 | 12-13 15:01 | nadie_te_dice | 26 s | 1.295 | 45 % | 38 % | 14.3 | 19.7 | 1.312 vistas (72h) |
