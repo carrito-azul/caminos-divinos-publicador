@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-17 21:15 · Videos medidos: 43 · Con dato de 24 h: 42 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-18 18:01 · Videos medidos: 44 · Con dato de 24 h: 42 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 154.744 reproducciones (medición 24h). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -48,7 +48,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-09-amigo-de-antes` | 12-09 19:01 | consecuencia_primero_pero | 33 s | 1.705 | 39 % | 34 % | 6.1 | 10.8 | 1.832 vistas (7d) |
 | `2026-12-10-prueba-me-devolvio-a-mi` 🧪 | 12-10 15:01 | contraste_pedi_recibi | 29 s | 1.400 | 43 % | 31 % | 0.8 | 9.9 | 1.410 vistas (7d) |
 | `2026-12-10-cuidar-a-todos` | 12-10 20:01 | pregunta_dialogo_pero | 25 s | 1.465 | 42 % | 39 % | 41.7 | 16.7 | 1.557 vistas (7d) |
-| `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | 1.684 | 42 % | 39 % | 8.7 | 5.8 | 1.744 vistas (72h) |
+| `2026-12-11-persona-correcta` | 12-11 18:01 | contraste_pedi_recibi | 30 s | 1.684 | 42 % | 39 % | 8.7 | 5.8 | 1.888 vistas (7d) |
 | `2026-12-12-mama-tuvo-miedo` | 12-12 18:01 | secreto_tu_pero | 29 s | 1.640 | 42 % | 31 % | 3.6 | 7.9 | 1.668 vistas (72h) |
 | `2026-12-06-prueba-paciencia-nadie` 🧪 | 12-13 15:01 | nadie_te_dice | 26 s | 1.295 | 45 % | 38 % | 14.3 | 19.7 | 1.312 vistas (72h) |
 | `2026-12-06-paciencia` | 12-13 18:01 | contraste_pedi_recibi | 24 s | 1.476 | 51 % | 35 % | 12.9 | 7.3 | 1.526 vistas (72h) |
@@ -56,6 +56,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-14-este-ano-te-dolio` | 12-15 18:02 | no_es_casualidad | 31 s | 154.744 | 32 % | 51 % | 21.9 | 21.8 | 154.744 vistas (24h) |
 | `2026-12-15-nadie-me-elige` | 12-16 18:02 | le_pedi_pero | 27 s | 2.720 | 29 % | 51 % | 0.9 | 6.1 | 2.720 vistas (24h) |
 | `2026-12-14-le-pedi-una-navidad-perfecta` | 12-17 18:02 | contraste_pedi_recibi | 27 s | — | — | — | — | — | 1.286 vistas (3h) |
+| `2026-12-18-extranas-a-quien-te-hizo-dano` | 12-18 18:01 | no_es_casualidad | 30 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -231,8 +232,8 @@ Sin datos todavía: reflexion.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (afirmacion_contraria), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-18-extranas-a-quien-te-hizo-dano` prueba no_es_casualidad. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-14-le-pedi-una-navidad-perfecta (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada. No repitas esas pruebas.
+- **Esperando datos:** 2026-12-14-le-pedi-una-navidad-perfecta, 2026-12-18-extranas-a-quien-te-hizo-dano (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
