@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-18 18:15 · Videos medidos: 44 · Con dato de 24 h: 43 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-18 19:15 · Videos medidos: 44 · Con dato de 24 h: 43 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 198.792 reproducciones (medición 72h). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -56,7 +56,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-14-este-ano-te-dolio` | 12-15 18:02 | no_es_casualidad | 31 s | 154.744 | 32 % | 51 % | 21.9 | 21.8 | 198.792 vistas (72h) |
 | `2026-12-15-nadie-me-elige` | 12-16 18:02 | le_pedi_pero | 27 s | 2.720 | 29 % | 51 % | 0.9 | 6.1 | 2.720 vistas (24h) |
 | `2026-12-14-le-pedi-una-navidad-perfecta` | 12-17 18:02 | contraste_pedi_recibi | 27 s | 1.319 | 31 % | 49 % | 0.8 | 2.4 | 1.319 vistas (24h) |
-| `2026-12-18-extranas-a-quien-te-hizo-dano` | 12-18 18:01 | no_es_casualidad | 30 s | — | — | — | — | — | — vistas (—) |
+| `2026-12-18-extranas-a-quien-te-hizo-dano` | 12-18 18:01 | no_es_casualidad | 30 s | — | — | — | — | — | 1.237 vistas (1h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
