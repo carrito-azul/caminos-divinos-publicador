@@ -2,10 +2,10 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-22 18:01 · Videos medidos: 48 · Con dato de 24 h: 46 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-22 18:15 · Videos medidos: 48 · Con dato de 24 h: 47 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
-- **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 198.792 reproducciones (medición 72h). Gancho: «No es casualidad que este año te haya dolido tanto.».
+- **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 214.617 reproducciones (medición 7d). Gancho: «No es casualidad que este año te haya dolido tanto.».
 - **Línea base (Reels de 2026 antes del sistema, 73):** mediana 1.362 reproducciones, salto 43 %, 10.1 s de reproducción media; el mejor llegó a 213.276.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
@@ -53,13 +53,13 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-06-prueba-paciencia-nadie` 🧪 | 12-13 15:01 | nadie_te_dice | 26 s | 1.295 | 45 % | 38 % | 14.3 | 19.7 | 1.316 vistas (7d) |
 | `2026-12-06-paciencia` | 12-13 18:01 | contraste_pedi_recibi | 24 s | 1.476 | 51 % | 35 % | 12.9 | 7.3 | 1.574 vistas (7d) |
 | `2026-12-14-le-pedi-todo-el-camino` | 12-14 18:02 | contraste_pedi_recibi | 29 s | 1.398 | 38 % | 42 % | 6.0 | 11.1 | 1.543 vistas (7d) |
-| `2026-12-14-este-ano-te-dolio` | 12-15 18:02 | no_es_casualidad | 31 s | 154.744 | 32 % | 51 % | 21.9 | 21.8 | 198.792 vistas (72h) |
+| `2026-12-14-este-ano-te-dolio` | 12-15 18:02 | no_es_casualidad | 31 s | 154.744 | 32 % | 51 % | 21.9 | 21.8 | 214.617 vistas (7d) |
 | `2026-12-15-nadie-me-elige` | 12-16 18:02 | le_pedi_pero | 27 s | 2.720 | 29 % | 51 % | 0.9 | 6.1 | 2.925 vistas (72h) |
 | `2026-12-14-le-pedi-una-navidad-perfecta` | 12-17 18:02 | contraste_pedi_recibi | 27 s | 1.319 | 31 % | 49 % | 0.8 | 2.4 | 1.345 vistas (72h) |
 | `2026-12-18-extranas-a-quien-te-hizo-dano` | 12-18 18:01 | no_es_casualidad | 30 s | 2.335 | 49 % | 30 % | 5.2 | 8.3 | 2.417 vistas (72h) |
 | `2026-12-19-llegaste-a-diciembre` | 12-19 18:01 | no_es_casualidad | 30 s | 5.591 | 40 % | 43 % | 17.7 | 10.0 | 5.959 vistas (72h) |
 | `2026-12-19-solo-en-navidad` | 12-20 18:01 | no_es_casualidad | 31 s | 1.924 | 31 % | 37 % | 1.3 | 8.8 | 1.924 vistas (24h) |
-| `2026-12-19-ansiedad-cena-navidad` | 12-21 18:02 | no_es_casualidad | 30 s | — | — | — | — | — | 1.270 vistas (3h) |
+| `2026-12-19-ansiedad-cena-navidad` | 12-21 18:02 | no_es_casualidad | 30 s | 1.318 | 34 % | 27 % | 1.8 | 3.5 | 1.318 vistas (24h) |
 | `2026-12-22-los-que-se-quedaron` | 12-22 18:01 | no_es_casualidad | 36 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
@@ -118,6 +118,7 @@ Hipótesis (14 nov 2026, con 5 videos): para llegar lejos un video tiene que pas
 | `2026-12-18-extranas-a-quien-te-hizo-dano` | 🔴 49 % | 🟡 30 % | 🟢 5.2 | 2.335 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-12-19-llegaste-a-diciembre` | 🟡 40 % | 🟡 43 % | 🟢 17.7 | 5.591 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-12-19-solo-en-navidad` | 🟡 31 % | 🟡 37 % | 🔴 1.3 | 1.924 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
+| `2026-12-19-ansiedad-cena-navidad` | 🟡 34 % | 🔴 27 % | 🔴 1.8 | 1.318 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 
 ## Carruseles
 
@@ -143,8 +144,8 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 | reto_al_espectador | 1 | 1.318 | 31 % | 26 % | 4.3 | pista (1 video) |
 | cold_open_segunda_persona | 2 | 1.270 | 34 % | 28 % | 1.9 | pista |
 | pregunta_directa | 1 | 1.764 | 34 % | 27 % | 4.7 | pista (1 video) |
+| no_es_casualidad | 6 | 28.009 | 37 % | 38 % | 9.6 | tendencia |
 | oracion_primera_persona | 2 | 1.258 | 37 % | 24 % | 0.9 | pista |
-| no_es_casualidad | 5 | 33.347 | 38 % | 40 % | 11.2 | tendencia |
 | sentimiento_no_dicho | 2 | 1.476 | 38 % | 36 % | 5.7 | pista |
 | lista_numerada | 1 | 1.454 | 39 % | 31 % | 10.9 | pista (1 video) |
 | historia | 1 | 1.339 | 39 % | 27 % | 0.0 | pista (1 video) |
@@ -169,7 +170,7 @@ Sin datos todavía: afirmacion_contraria, promesa.
 |---|---|---|---|---|---|---|
 | curiosidad | 1 | 1.368 | 23 % | 72 % | 0.0 | pista (1 video) |
 | identificacion | 11 | 1.333 | 36 % | 30 % | 4.8 | regla |
-| alivio | 19 | 12.410 | 39 % | 40 % | 8.4 | regla |
+| alivio | 20 | 11.855 | 39 % | 40 % | 8.1 | regla |
 | nostalgia | 1 | 1.705 | 39 % | 34 % | 6.1 | pista (1 video) |
 | esperanza | 6 | 1.481 | 40 % | 37 % | 3.2 | tendencia |
 | ternura | 2 | 1.594 | 40 % | 32 % | 3.7 | pista |
@@ -184,7 +185,7 @@ Sin datos todavía: afirmacion_contraria, promesa.
 |---|---|---|---|---|---|---|
 | psicologia_cotidiana | 2 | 1.566 | 29 % | 50 % | 2.4 | pista |
 | proposito | 5 | 3.869 | 34 % | 42 % | 6.7 | tendencia |
-| emociones | 12 | 14.783 | 35 % | 38 % | 8.2 | regla |
+| emociones | 13 | 13.747 | 35 % | 37 % | 7.7 | regla |
 | habitos | 2 | 911 | 40 % | 33 % | 12.2 | pista |
 | fe | 6 | 1.934 | 42 % | 32 % | 2.7 | tendencia |
 | relaciones | 19 | 3.224 | 42 % | 36 % | 7.5 | regla |
@@ -197,7 +198,7 @@ Sin datos todavía: afirmacion_contraria, promesa.
 | llamado_seguir | 3 | 1.282 | 36 % | 23 % | 2.1 | tendencia |
 | llamado_comentar | 2 | 1.258 | 37 % | 24 % | 0.9 | pista |
 | llamado_guardar | 4 | 1.316 | 38 % | 30 % | 4.8 | tendencia |
-| llamado_enviar | 32 | 8.025 | 40 % | 39 % | 8.5 | regla |
+| llamado_enviar | 33 | 7.822 | 40 % | 39 % | 8.3 | regla |
 | comentar_amen | 1 | 1.200 | 41 % | 24 % | 0.0 | pista (1 video) |
 
 Sin datos todavía: reflexion.
@@ -207,7 +208,7 @@ Sin datos todavía: reflexion.
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
 | con relato bíblico | 5 | 1.551 | 32 % | 34 % | 9.4 | tendencia |
-| sin relato | 41 | 6.507 | 40 % | 37 % | 6.6 | regla |
+| sin relato | 42 | 6.384 | 39 % | 37 % | 6.5 | regla |
 
 **Estilo visual**
 
@@ -218,7 +219,7 @@ Sin datos todavía: reflexion.
 | silueta + metáforas luminosas | 1 | 1.764 | 34 % | 27 % | 4.7 | pista (1 video) |
 | personajes 2D en un mundo 3D con cámara libre | 2 | 1.358 | 35 % | 46 % | 3.4 | pista |
 | personajes 2D en escenarios cotidianos y un mundo 3D con cámara libre | 2 | 80.168 | 36 % | 47 % | 19.8 | pista |
-| personajes 2D en escenarios cotidianos | 36 | 2.793 | 39 % | 35 % | 6.5 | regla |
+| personajes 2D en escenarios cotidianos | 37 | 2.753 | 39 % | 35 % | 6.4 | regla |
 | personajes 2D en escenarios cotidianos, con humor | 2 | 1.386 | 48 % | 36 % | 13.6 | pista |
 | personajes 2D: su cuarto de noche y al amanecer, el celular, la calle y un sitio de recuerdo | 1 | 2.335 | 49 % | 30 % | 5.2 | pista (1 video) |
 
@@ -229,20 +230,20 @@ Sin datos todavía: reflexion.
 | 50-60 s | 7 | 1.370 | 34 % | 35 % | 4.0 | tendencia |
 | más de 60 s | 1 | 1.764 | 34 % | 27 % | 4.7 | pista (1 video) |
 | 40-50 s | 9 | 1.389 | 37 % | 36 % | 6.5 | tendencia |
-| menos de 40 s | 29 | 8.645 | 41 % | 38 % | 7.9 | regla |
+| menos de 40 s | 30 | 8.400 | 41 % | 37 % | 7.7 | regla |
 
 **Tema universal (pruebas que pasa, de 4)**
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| 4 | 9 | 19.175 | 36 % | 40 % | 6.4 | tendencia |
+| 4 | 10 | 17.389 | 35 % | 38 % | 5.9 | regla |
 | 3 | 1 | 1.725 | 38 % | 50 % | 5.6 | pista (1 video) |
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (afirmacion_contraria), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
 - **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-19-ansiedad-cena-navidad, 2026-12-22-los-que-se-quedaron (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Esperando datos:** 2026-12-22-los-que-se-quedaron (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
