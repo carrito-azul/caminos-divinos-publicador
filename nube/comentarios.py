@@ -28,6 +28,7 @@ FUERZA = re.compile(r"aqu[ií] sigo|me levant|levantad|super[eé]|sobreviv|sal[i
 ALEGRIA = re.compile(r"mejor a[ñn]o|mejores a[ñn]os|feliz|felicidad|bendecid|maravillos|buen a[ñn]o", re.I)
 ESPERANZA = re.compile(r"2027|pr[oó]ximo a[ñn]o|a[ñn]o nuevo|conf[ií]o|esperanza|ser[aá] mejor|vendr[aá]", re.I)
 FE = re.compile(r"\bdios\b|jes[uú]s|cristo|se[ñn]or\b|\bfe\b|gloria a", re.I)
+SALUDO = re.compile(r"\bhola\b|\bholi\b|\bhey\b|saludo|salud[aá]|buen[oa]s? (d[ií]a|tarde|noche)|buenas\b|qu[eé] tal|desde (m[eé]xico|colombia|per[uú]|chile|argentina|espa[ñn]a|venezuela|ecuador|bolivia|usa|estados unidos)", re.I)
 RISA = re.compile(r"(ja){2,}|jsj|ajj|(je){2,}|\bxd\b|😂|🤣", re.I)
 ORACION = re.compile(r"\b(ora|oren|orar|oración|oracion|oraciones|reza|recen)\b.*\b(por|para)\b|pido (una )?oraci", re.I)
 DOLOR = re.compile(r"triste|trizte|duele|doli[oó]|dolor|llor|\bsol[oa]\b|depres|ansiedad|dif[ií]cil|cansad|enferm|separ|😢|😭|💔|🥺", re.I)
@@ -118,6 +119,9 @@ RESPUESTAS = {
         "Ese mensaje nos llenó el corazón 💛",
         "Lo recibimos con mucha gratitud 🙏💛",
         "Con gente así da gusto compartir ✨"],
+    "saludo": ["¡Hola! 👋 Gracias por pasar por aquí 🤍", "¡Un saludo grande para ti! 🙌🤍", "¡Hola! Qué gusto tenerte por aquí ✨",
+               "Saludos con mucho cariño 🤗🤍", "¡Hola! Que Dios te bendiga hoy 🙏🤍", "Te saludamos con un abrazo 🫂🤍",
+               "¡Hola! Que tengas un día lleno de paz 🌤️🤍"],
     "siguiente": ["¡Gracias por seguirnos! 🤍 Pronto llega más.", "Vienen más pronto 🙌 Quédate por aquí. 🤍", "¡Claro! Atentos a lo que viene ✨🤍",
         "Se viene más contenido 🎬🤍"],
     "otro": ["Gracias por estar aquí 🤍", "Gracias por compartirlo 🤍🙏", "Te leemos 🤍", "Qué bueno tenerte por aquí 🙌",
@@ -165,6 +169,8 @@ def decidir(texto, usadas=()):
         cat = "gracias"
     elif FE.search(t):
         cat = "fe"
+    elif SALUDO.search(t):
+        cat = "saludo"
     else:
         cat = "otro"
     libres = [r for r in RESPUESTAS[cat] if r not in usadas]
