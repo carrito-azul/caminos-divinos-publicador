@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-24 18:01 · Videos medidos: 50 · Con dato de 24 h: 49 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-24 18:15 · Videos medidos: 50 · Con dato de 24 h: 49 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 214.617 reproducciones (medición 7d). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -55,11 +55,11 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-14-le-pedi-todo-el-camino` | 12-14 18:02 | contraste_pedi_recibi | 29 s | 1.398 | 38 % | 42 % | 6.0 | 11.1 | 1.543 vistas (7d) |
 | `2026-12-14-este-ano-te-dolio` | 12-15 18:02 | no_es_casualidad | 31 s | 154.744 | 32 % | 51 % | 21.9 | 21.8 | 214.617 vistas (7d) |
 | `2026-12-15-nadie-me-elige` | 12-16 18:02 | le_pedi_pero | 27 s | 2.720 | 29 % | 51 % | 0.9 | 6.1 | 3.134 vistas (7d) |
-| `2026-12-14-le-pedi-una-navidad-perfecta` | 12-17 18:02 | contraste_pedi_recibi | 27 s | 1.319 | 31 % | 49 % | 0.8 | 2.4 | 1.345 vistas (72h) |
+| `2026-12-14-le-pedi-una-navidad-perfecta` | 12-17 18:02 | contraste_pedi_recibi | 27 s | 1.319 | 31 % | 49 % | 0.8 | 2.4 | 1.368 vistas (7d) |
 | `2026-12-18-extranas-a-quien-te-hizo-dano` | 12-18 18:01 | no_es_casualidad | 30 s | 2.335 | 49 % | 30 % | 5.2 | 8.3 | 2.417 vistas (72h) |
 | `2026-12-19-llegaste-a-diciembre` | 12-19 18:01 | no_es_casualidad | 30 s | 5.591 | 40 % | 43 % | 17.7 | 10.0 | 5.959 vistas (72h) |
 | `2026-12-19-solo-en-navidad` | 12-20 18:01 | no_es_casualidad | 31 s | 1.924 | 31 % | 37 % | 1.3 | 8.8 | 2.020 vistas (72h) |
-| `2026-12-19-ansiedad-cena-navidad` | 12-21 18:02 | no_es_casualidad | 30 s | 1.318 | 34 % | 27 % | 1.8 | 3.5 | 1.318 vistas (24h) |
+| `2026-12-19-ansiedad-cena-navidad` | 12-21 18:02 | no_es_casualidad | 30 s | 1.318 | 34 % | 27 % | 1.8 | 3.5 | 1.359 vistas (72h) |
 | `2026-12-22-los-que-se-quedaron` | 12-22 18:01 | no_es_casualidad | 36 s | 51.806 | 29 % | 57 % | 53.4 | 14.0 | 51.806 vistas (24h) |
 | `2026-12-23-ser-fuerte` | 12-23 18:01 | no_es_casualidad | 31 s | 1.669 | 35 % | 40 % | 16.2 | 13.3 | 1.669 vistas (24h) |
 | `2026-12-24-no-hubo-lugar` | 12-24 18:01 | no_es_casualidad | 35 s | — | — | — | — | — | — vistas (—) |
