@@ -6,7 +6,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 214.617 reproducciones (medición 7d). Gancho: «No es casualidad que este año te haya dolido tanto.».
-- **Línea base (Reels de 2026 antes del sistema, 76):** mediana 1.382 reproducciones, salto 43 %, 10.4 s de reproducción media; el mejor llegó a 221.963.
+- **Línea base (Reels de 2026 antes del sistema, 77):** mediana 1.392 reproducciones, salto 44 %, 10.3 s de reproducción media; el mejor llegó a 226.030.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
 ## Cada video
