@@ -1,10 +1,10 @@
-"""Regla BIBLIA: quien escribe la palabra recibe el enlace del regalo, sin que nadie intervenga. BORRADOR: no esta activo.
+"""Regla BIBLIA: quien escribe la palabra recibe el enlace del regalo, sin que nadie intervenga. Activa desde el 27 dic 2026.
 
 La usan comentarios.py (comentarios de Instagram y YouTube) y mensajes.py (mensajes de Instagram).
 - Lo grave (crisis, violencia) manda siempre: nunca recibe el regalo ni una oferta.
 - Solo cuenta como pedido un texto corto con la palabra sola o con «quiero», «dame», etc. «La Biblia dice que...» no lo es.
 - Instagram deja mandar UN mensaje privado por comentario, hasta 7 dias despues. Si Meta lo rechaza, la respuesta publica
-  invita a escribir BIBLIA por mensaje, que tambien se contesta solo.
+  manda al enlace del perfil. (Contestar por API un mensaje directo falla con el error 10: probado el 27 dic 2026.)
 - El repositorio es publico: no se imprime quien escribio ni que dijo.
 """
 import json, re, urllib.parse
@@ -22,8 +22,8 @@ PUBLICAS = ["Te lo enviamos por mensaje 🤍 Si no lo ves, revisa tus solicitude
             "Ya te escribimos por privado 🤍 Que te acompañe.", "Te llegó por mensaje 📖 Ojalá te sirva mucho.",
             "Enviado 🤍 Empieza por el libro que más necesites.", "Tu guía te espera en los mensajes 🤍 Gracias por pedirla.",
             "Ya va en camino a tus mensajes 🤍📖", "Revisa tus mensajes, ahí está tu regalo 🎁🤍"]
-RESPALDO = ["Escríbenos BIBLIA por mensaje y te lo enviamos 🤍📖", "¡Claro! Mándanos BIBLIA por mensaje y ahí te llega el enlace 🤍",
-            "Está en el enlace de nuestro perfil 📖🤍 O escríbenos BIBLIA por mensaje."]
+RESPALDO = ["Está en el enlace de nuestro perfil 📖🤍", "¡Claro! Entra al enlace de nuestro perfil y descárgalo 🤍",
+            "Lo encuentras en el enlace de nuestro perfil 🤍 Es gratis."]
 YOUTUBE = ["¡Es tuyo! 📖 El enlace está en el perfil del canal 🤍", "Lo encuentras en el enlace del perfil del canal 🤍 Es gratis.",
            "Entra al enlace del perfil del canal y descárgalo gratis 📖🤍"]
 
