@@ -52,6 +52,33 @@ def plantilla(texto):
     return None
 
 
+def apuntar(cuando, grave):
+    """Una linea en mensajes-pendientes.md, sin decir quien ni que."""
+    local = cuando.astimezone(timezone(timedelta(hours=-5)))
+    nuevo = not os.path.exists(PENDIENTES)
+    with open(PENDIENTES, "a", encoding="utf-8") as f:
+        if nuevo:
+            f.write("# Mensajes directos por responder\n\nLos apunta la nube: son los que no se contestan con plantilla. "
+                    "Pídele al asistente «responde los mensajes pendientes». Instagram solo deja responder por la API "
+                    "dentro de las 24 h del último mensaje (hora de Colombia).\n\n")
+        f.write(f"- {'URGENTE · ' if grave else ''}{local:%Y-%m-%d %H:%M} · un mensaje por leer en Instagram "
+                f"(responder antes de {local + timedelta(hours=24):%d/%m %H:%M})\n")
+
+
+def graves_tapados(msgs, hechos, ahora):
+    """Mensajes graves a los que solo contesto la automatica de Meta (palabra BIBLIA): tambien se avisan."""
+    salen = []
+    for m in msgs:
+        if m.get("from", {}).get("username") == YO:
+            if biblia.PAGINA not in (m.get("message") or ""):
+                break       # ya contesto una persona
+            continue
+        cuando = datetime.strptime(m["created_time"], "%Y-%m-%dT%H:%M:%S%z")
+        if m["id"] not in hechos and ahora - cuando <= timedelta(hours=VENTANA_H) and GRAVE.search(m.get("message") or ""):
+            salen.append((m["id"], cuando))
+    return salen
+
+
 def revisar_mensajes(meta, http, env, log, alerta):
     """meta/http/log/alerta: las funciones de ciclo.py. env: necesita FB_PAGE_ID, FB_PAGE_TOKEN, GRAPH_VERSION."""
     if not env.get("FB_PAGE_ID"):
@@ -67,7 +94,16 @@ def revisar_mensajes(meta, http, env, log, alerta):
             continue
         ult = msgs[0]
         quien = ult.get("from", {}).get("username")
-        if quien == YO or ult["id"] in hechos:
+        if quien == YO:
+            tapados = graves_tapados(msgs, hechos, ahora)
+            if tapados:
+                apuntar(tapados[0][1], True)
+                log("DM apuntado para Cesar")
+                alerta("Hay un mensaje URGENTE en Instagram. Ábrelo y respóndele tú cuanto antes.")
+                hechos.update(i for i, _ in tapados)
+                cambio = True
+            continue
+        if ult["id"] in hechos:
             continue
         cuando = datetime.strptime(ult["created_time"], "%Y-%m-%dT%H:%M:%S%z")
         if ahora - cuando > timedelta(hours=VENTANA_H):
@@ -99,15 +135,7 @@ def revisar_mensajes(meta, http, env, log, alerta):
                 log("DM rechazado por Meta (error 10)")
         if not enviado:
             grave = bool(GRAVE.search(texto))
-            local = cuando.astimezone(timezone(timedelta(hours=-5)))
-            nuevo = not os.path.exists(PENDIENTES)
-            with open(PENDIENTES, "a", encoding="utf-8") as f:
-                if nuevo:
-                    f.write("# Mensajes directos por responder\n\nLos apunta la nube: son los que no se contestan con plantilla. "
-                            "Pídele al asistente «responde los mensajes pendientes». Instagram solo deja responder por la API "
-                            "dentro de las 24 h del último mensaje (hora de Colombia).\n\n")
-                f.write(f"- {'URGENTE · ' if grave else ''}{local:%Y-%m-%d %H:%M} · un mensaje por leer en Instagram "
-                        f"(responder antes de {local + timedelta(hours=24):%d/%m %H:%M})\n")
+            apuntar(cuando, grave)
             log("DM apuntado para Cesar")
             if grave:
                 alerta("Hay un mensaje URGENTE en Instagram. Ábrelo y respóndele tú cuanto antes.")
