@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-27 21:15 · Videos medidos: 53 · Con dato de 24 h: 52 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-28 18:01 · Videos medidos: 54 · Con dato de 24 h: 53 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 214.617 reproducciones (medición 7d). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -63,9 +63,10 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-22-los-que-se-quedaron` | 12-22 18:01 | no_es_casualidad | 36 s | 51.806 | 29 % | 57 % | 53.4 | 14.0 | 70.824 vistas (72h) |
 | `2026-12-23-ser-fuerte` | 12-23 18:01 | no_es_casualidad | 31 s | 1.669 | 35 % | 40 % | 16.2 | 13.3 | 1.761 vistas (72h) |
 | `2026-12-24-no-hubo-lugar` | 12-24 18:01 | no_es_casualidad | 35 s | 1.444 | 47 % | 32 % | 2.6 | 9.5 | 1.483 vistas (72h) |
-| `2026-12-25-no-hiciste-mucho` | 12-25 18:01 | afirmacion_contraria | 33 s | 1.346 | 65 % | 23 % | 9.3 | 3.4 | 1.346 vistas (24h) |
+| `2026-12-25-no-hiciste-mucho` | 12-25 18:01 | afirmacion_contraria | 33 s | 1.346 | 65 % | 23 % | 9.3 | 3.4 | 1.380 vistas (72h) |
 | `2026-12-26-nunca-haces-nada` | 12-26 18:01 | dialogo_herida | 29 s | 1.572 | 47 % | 28 % | 5.9 | 4.4 | 1.572 vistas (24h) |
-| `2026-12-27-con-quien-camino` | 12-27 18:01 | declaracion_primera_persona | 30 s | — | — | — | — | — | 1.702 vistas (3h) |
+| `2026-12-27-con-quien-camino` | 12-27 18:01 | declaracion_primera_persona | 30 s | 2.635 | 46 % | 36 % | 28.7 | 12.0 | 2.635 vistas (24h) |
+| `2026-12-28-mensaje-sin-enviar` | 12-28 18:01 | secreto_tu_pero | 36 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -129,6 +130,7 @@ Hipótesis (14 nov 2026, con 5 videos): para llegar lejos un video tiene que pas
 | `2026-12-24-no-hubo-lugar` | 🔴 47 % | 🟡 32 % | 🟡 2.6 | 1.444 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-12-25-no-hiciste-mucho` | 🔴 65 % | 🔴 23 % | 🟢 9.3 | 1.346 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-12-26-nunca-haces-nada` | 🔴 47 % | 🔴 28 % | 🟢 5.9 | 1.572 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
+| `2026-12-27-con-quien-camino` | 🔴 46 % | 🟡 36 % | 🟢 28.7 | 2.635 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 
 ## Carruseles
 
@@ -169,6 +171,7 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 | confesion_pero | 2 | 1.318 | 42 % | 32 % | 3.0 | pista |
 | lo_imposible_pero | 1 | 1.415 | 44 % | 28 % | 1.7 | pista (1 video) |
 | nadie_te_dice | 1 | 1.295 | 45 % | 38 % | 14.3 | pista (1 video) |
+| declaracion_primera_persona | 1 | 2.635 | 46 % | 36 % | 28.7 | pista (1 video) |
 | dialogo_herida | 1 | 1.572 | 47 % | 28 % | 5.9 | pista (1 video) |
 | dialogo_queja | 2 | 2.974 | 48 % | 34 % | 3.6 | pista |
 | dialogo_jesus_pero | 2 | 1.500 | 50 % | 37 % | 7.0 | pista |
@@ -185,8 +188,8 @@ Sin datos todavía: promesa.
 | identificacion | 11 | 1.333 | 36 % | 30 % | 4.8 | regla |
 | alivio | 21 | 11.370 | 38 % | 40 % | 8.5 | regla |
 | nostalgia | 1 | 1.705 | 39 % | 34 % | 6.1 | pista (1 video) |
-| esperanza | 6 | 1.481 | 40 % | 37 % | 3.2 | tendencia |
 | ternura | 2 | 1.594 | 40 % | 32 % | 3.7 | pista |
+| esperanza | 7 | 1.646 | 41 % | 37 % | 6.9 | tendencia |
 | desahogo | 1 | 1.200 | 41 % | 24 % | 0.0 | pista (1 video) |
 | descanso | 1 | 1.465 | 42 % | 39 % | 41.7 | pista (1 video) |
 | humor_ternura | 2 | 1.386 | 48 % | 36 % | 13.6 | pista |
@@ -202,6 +205,7 @@ Sin datos todavía: promesa.
 | habitos | 2 | 911 | 40 % | 33 % | 12.2 | pista |
 | fe | 6 | 1.934 | 42 % | 32 % | 2.7 | tendencia |
 | relaciones | 19 | 3.224 | 42 % | 36 % | 7.5 | regla |
+| esperanza | 1 | 2.635 | 46 % | 36 % | 28.7 | pista (1 video) |
 
 **Tipo de cierre**
 
@@ -211,7 +215,7 @@ Sin datos todavía: promesa.
 | llamado_seguir | 3 | 1.282 | 36 % | 23 % | 2.1 | tendencia |
 | llamado_comentar | 2 | 1.258 | 37 % | 24 % | 0.9 | pista |
 | llamado_guardar | 4 | 1.316 | 38 % | 30 % | 4.8 | tendencia |
-| llamado_enviar | 38 | 8.314 | 40 % | 39 % | 9.5 | regla |
+| llamado_enviar | 39 | 8.169 | 41 % | 39 % | 10.0 | regla |
 | comentar_amen | 1 | 1.200 | 41 % | 24 % | 0.0 | pista (1 video) |
 
 Sin datos todavía: reflexion.
@@ -221,7 +225,7 @@ Sin datos todavía: reflexion.
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
 | con relato bíblico | 5 | 1.551 | 32 % | 34 % | 9.4 | tendencia |
-| sin relato | 47 | 6.935 | 40 % | 37 % | 7.7 | regla |
+| sin relato | 48 | 6.846 | 40 % | 37 % | 8.1 | regla |
 
 **Estilo visual**
 
@@ -233,6 +237,7 @@ Sin datos todavía: reflexion.
 | personajes 2D en un mundo 3D con cámara libre | 2 | 1.358 | 35 % | 46 % | 3.4 | pista |
 | personajes 2D en escenarios cotidianos y un mundo 3D con cámara libre | 2 | 80.168 | 36 % | 47 % | 19.8 | pista |
 | personajes 2D en escenarios cotidianos | 39 | 3.983 | 39 % | 35 % | 7.9 | regla |
+| cuento pintado: personajes de cabeza y ojos grandes, pincelada, luz fría contra cálida | 1 | 2.635 | 46 % | 36 % | 28.7 | pista (1 video) |
 | personajes 2D en escenarios bíblicos y cotidianos | 1 | 1.444 | 47 % | 32 % | 2.6 | pista (1 video) |
 | personajes 2D en escenarios cotidianos, con la frase hecha piedra como hilo | 1 | 1.572 | 47 % | 28 % | 5.9 | pista (1 video) |
 | personajes 2D en escenarios cotidianos, con humor | 2 | 1.386 | 48 % | 36 % | 13.6 | pista |
@@ -246,7 +251,7 @@ Sin datos todavía: reflexion.
 | 50-60 s | 7 | 1.370 | 34 % | 35 % | 4.0 | tendencia |
 | más de 60 s | 1 | 1.764 | 34 % | 27 % | 4.7 | pista (1 video) |
 | 40-50 s | 9 | 1.389 | 37 % | 36 % | 6.5 | tendencia |
-| menos de 40 s | 35 | 8.853 | 41 % | 37 % | 9.1 | regla |
+| menos de 40 s | 36 | 8.680 | 41 % | 37 % | 9.6 | regla |
 
 **Tema universal (pruebas que pasa, de 4)**
 
@@ -254,12 +259,12 @@ Sin datos todavía: reflexion.
 |---|---|---|---|---|---|---|
 | 4 | 10 | 17.389 | 35 % | 38 % | 5.9 | regla |
 | 3 | 1 | 1.725 | 38 % | 50 % | 5.6 | pista (1 video) |
-| 5 | 5 | 11.567 | 45 % | 36 % | 17.5 | tendencia |
+| 5 | 6 | 10.079 | 45 % | 36 % | 19.3 | tendencia |
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
-- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-28-mensaje-sin-enviar` prueba secreto_tu_pero; `2026-12-29-alguien-oro-por-ti` prueba no_es_casualidad; `2026-12-30-doce-deseos` prueba promesa; `2026-12-31-el-abrazo-que-falta` prueba afirmacion_directa; `2027-01-01-sin-ganas` prueba no_es_casualidad; `2027-01-02-rut-la-que-se-quedo` prueba frase_conocida_mal_entendida. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-27-con-quien-camino (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-29-alguien-oro-por-ti` prueba no_es_casualidad; `2026-12-30-doce-deseos` prueba promesa; `2026-12-31-el-abrazo-que-falta` prueba afirmacion_directa; `2027-01-01-sin-ganas` prueba no_es_casualidad; `2027-01-02-rut-la-que-se-quedo` prueba frase_conocida_mal_entendida. No repitas esas pruebas.
+- **Esperando datos:** 2026-12-28-mensaje-sin-enviar (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
