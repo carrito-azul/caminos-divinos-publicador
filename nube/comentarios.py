@@ -6,12 +6,16 @@ Contesta los sencillos con plantillas fijas; lo delicado se deja sin contestar p
 - Algo grave (suicidio, violencia, abuso): sin plantilla; la ejecucion falla para que GitHub le escriba a Cesar.
 - SOLO_PRUEBA=1: no publica nada.
 """
-import json, os, random, re, sys, urllib.error, urllib.parse, urllib.request
+import json, os, random, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
+
+import biblia
 
 YO = "caminos_divinos"
 DIAS = 7            # no se contestan comentarios mas viejos
 MAX_POR_VUELTA = 15 # tope por red y por vuelta, para no parecer spam
+MAX_REGALOS = 20    # pedidos de BIBLIA por red y por vuelta
+PAUSA = 4           # segundos entre envios, para no mandar rafagas
 PRUEBA = os.environ.get("SOLO_PRUEBA") == "1"
 
 GRAVE = re.compile(r"suicid|matarme|me quiero morir|quiero morir|no quiero vivir|quitarme la vida|hacerme da[ñn]o|cortarme|autolesi|"
@@ -183,7 +187,9 @@ def pedir(url, datos=None, headers=None):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read().decode() or "{}")
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='ignore')[:200]}")
+        error = RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='ignore')[:400]}")
+        biblia.frenar(error)
+        raise error
 
 
 def reciente(fecha):
@@ -191,9 +197,22 @@ def reciente(fecha):
     return datetime.now(timezone.utc) - f
 
 
-def atender(red, pendientes, publicar, usadas):
+def atender(red, pendientes, publicar, usadas, regalar):
     """pendientes: [(id, texto, fecha)]. Devuelve (hechos, para_cesar, graves_nuevos)."""
-    hechos = cesar = graves = 0
+    hechos = cesar = graves = regalos = 0
+    # Los pedidos del regalo van primero, con su propio tope
+    for cid, texto, fecha in pendientes:
+        if regalos >= MAX_REGALOS or reciente(fecha) > timedelta(days=DIAS) or not biblia.pide_regalo(texto, GRAVE):
+            continue
+        if PRUEBA:
+            print(f"[prueba] {red}: regalo")
+        else:
+            resp = regalar(cid, regalos)
+            publicar(cid, resp)
+            usadas.add(resp)
+            time.sleep(PAUSA)
+        regalos += 1
+    pendientes = [p for p in pendientes if not biblia.pide_regalo(p[1], GRAVE)]
     for cid, texto, fecha in pendientes:
         edad = reciente(fecha)
         if edad > timedelta(days=DIAS):
@@ -210,9 +229,10 @@ def atender(red, pendientes, publicar, usadas):
             print(f"[prueba] {red}: {cat} -> {resp}")
         else:
             publicar(cid, resp)
+            time.sleep(PAUSA)
         usadas.add(resp)
         hechos += 1
-    print(f"{red}: respondidos {hechos}, para Cesar {cesar}")
+    print(f"{red}: regalos {regalos}, respondidos {hechos}, para Cesar {cesar}")
     return graves
 
 
@@ -239,7 +259,11 @@ def instagram(env):
     def publicar(cid, texto):
         pedir(f"{base}/{cid}/replies", urllib.parse.urlencode({"message": texto, "access_token": token}).encode())
 
-    return atender("Instagram", pendientes, publicar, usadas)
+    def regalar(cid, n):
+        ok = biblia.privado_a_comentario(pedir, base, env.get("FB_PAGE_ID"), token, cid)
+        return biblia.elegir(biblia.PUBLICAS if ok else biblia.RESPALDO, usadas, n)
+
+    return atender("Instagram", pendientes, publicar, usadas, regalar)
 
 
 def youtube(env):
@@ -266,7 +290,7 @@ def youtube(env):
         pedir(api + "comments?part=snippet", json.dumps({"snippet": {"parentId": cid, "textOriginal": texto}}).encode(),
               dict(auth, **{"Content-Type": "application/json"}))
 
-    return atender("YouTube", pendientes, publicar, usadas)
+    return atender("YouTube", pendientes, publicar, usadas, lambda cid, n: biblia.elegir(biblia.YOUTUBE, usadas, n))
 
 
 def main(env):
