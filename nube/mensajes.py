@@ -15,6 +15,8 @@ Reglas (para no meter la pata en nombre de Cesar):
 import json, os, re, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
+import biblia
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESTADO = os.path.join(RAIZ, "respondidos_dm.json")
 PENDIENTES = os.path.join(RAIZ, "mensajes-pendientes.md")
@@ -76,7 +78,9 @@ def revisar_mensajes(meta, http, env, log, alerta):
                 break
             nuevos.append(m)
         texto = " ".join((m.get("message") or "").strip() for m in reversed(nuevos)).strip()
-        resp = plantilla(texto)
+        # Se mira cada mensaje nuevo por separado; si alguno es grave, el conjunto va a Cesar
+        pide = not GRAVE.search(texto) and any(biblia.pide_regalo(m.get("message"), GRAVE) for m in nuevos)
+        resp = biblia.texto_dm() if pide else plantilla(texto)
         if resp:
             v = env.get("GRAPH_VERSION") or "v25.0"
             http("POST", f"https://graph.facebook.com/{v}/{env['FB_PAGE_ID']}/messages?" + urllib.parse.urlencode({"access_token": env["FB_PAGE_TOKEN"]}),
