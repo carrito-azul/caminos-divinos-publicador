@@ -81,12 +81,23 @@ def revisar_mensajes(meta, http, env, log, alerta):
         # Se mira cada mensaje nuevo por separado; si alguno es grave, el conjunto va a Cesar
         pide = not GRAVE.search(texto) and any(biblia.pide_regalo(m.get("message"), GRAVE) for m in nuevos)
         resp = biblia.texto_dm() if pide else plantilla(texto)
+        enviado = False
         if resp:
             v = env.get("GRAPH_VERSION") or "v25.0"
-            http("POST", f"https://graph.facebook.com/{v}/{env['FB_PAGE_ID']}/messages?" + urllib.parse.urlencode({"access_token": env["FB_PAGE_TOKEN"]}),
-                 json.dumps({"recipient": {"id": ult["from"]["id"]}, "message": {"text": resp}}).encode(), {"Content-Type": "application/json"})
-            log("DM respondido con plantilla")
-        else:
+            # Si Meta rechaza uno (27 dic 2026: error 10 dentro de las 24 h), se apunta y se sigue con los demas
+            try:
+                http("POST", f"https://graph.facebook.com/{v}/{env['FB_PAGE_ID']}/messages?" + urllib.parse.urlencode({"access_token": env["FB_PAGE_TOKEN"]}),
+                     json.dumps({"recipient": {"id": ult["from"]["id"]}, "message": {"text": resp}}).encode(), {"Content-Type": "application/json"})
+                enviado = True
+                log("DM respondido con plantilla")
+            except Exception as e:
+                if not re.match(r"10 -", str(e)):
+                    log(f"ERROR en un DM: {str(e)[:120]}")
+                    if re.match(r"(4|17|32|190|368|613) -", str(e)):
+                        raise   # llave caida, limite o bloqueo: se corta la vuelta
+                    continue    # fallo pasajero: se reintenta en el proximo ciclo
+                log("DM rechazado por Meta (error 10)")
+        if not enviado:
             grave = bool(GRAVE.search(texto))
             local = cuando.astimezone(timezone(timedelta(hours=-5)))
             nuevo = not os.path.exists(PENDIENTES)
