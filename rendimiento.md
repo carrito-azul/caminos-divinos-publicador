@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-27 19:15 · Videos medidos: 53 · Con dato de 24 h: 52 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-27 21:15 · Videos medidos: 53 · Con dato de 24 h: 52 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 214.617 reproducciones (medición 7d). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -65,7 +65,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-24-no-hubo-lugar` | 12-24 18:01 | no_es_casualidad | 35 s | 1.444 | 47 % | 32 % | 2.6 | 9.5 | 1.483 vistas (72h) |
 | `2026-12-25-no-hiciste-mucho` | 12-25 18:01 | afirmacion_contraria | 33 s | 1.346 | 65 % | 23 % | 9.3 | 3.4 | 1.346 vistas (24h) |
 | `2026-12-26-nunca-haces-nada` | 12-26 18:01 | dialogo_herida | 29 s | 1.572 | 47 % | 28 % | 5.9 | 4.4 | 1.572 vistas (24h) |
-| `2026-12-27-con-quien-camino` | 12-27 18:01 | declaracion_primera_persona | 30 s | — | — | — | — | — | 1.263 vistas (1h) |
+| `2026-12-27-con-quien-camino` | 12-27 18:01 | declaracion_primera_persona | 30 s | — | — | — | — | — | 1.702 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
