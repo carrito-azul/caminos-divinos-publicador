@@ -263,7 +263,7 @@ Sin datos todavía: reflexion.
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
-- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-29-alguien-oro-por-ti` prueba no_es_casualidad; `2026-12-30-doce-deseos` prueba promesa; `2026-12-31-el-abrazo-que-falta` prueba afirmacion_directa; `2027-01-01-sin-ganas` prueba no_es_casualidad; `2027-01-02-rut-la-que-se-quedo` prueba frase_conocida_mal_entendida; `2027-01-03-job-algo-habras-hecho` prueba confesion_primera_persona. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2026-12-29-alguien-oro-por-ti` prueba no_es_casualidad; `2026-12-30-doce-deseos` prueba promesa; `2026-12-31-el-abrazo-que-falta` prueba afirmacion_directa; `2027-01-01-sin-ganas` prueba no_es_casualidad; `2027-01-02-rut-la-que-se-quedo` prueba frase_conocida_mal_entendida; `2027-01-03-job-algo-habras-hecho` prueba confesion_primera_persona; `2027-01-04-salmo-88-sin-final-feliz` prueba contraste_pero_tu. No repitas esas pruebas.
 - **Esperando datos:** 2026-12-28-mensaje-sin-enviar (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
