@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-30 19:15 · Videos medidos: 56 · Con dato de 24 h: 55 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-30 21:15 · Videos medidos: 56 · Con dato de 24 h: 55 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 214.617 reproducciones (medición 7d). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -68,7 +68,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-27-con-quien-camino` | 12-27 18:01 | declaracion_primera_persona | 30 s | 2.635 | 46 % | 36 % | 28.7 | 12.0 | 2.819 vistas (72h) |
 | `2026-12-28-mensaje-sin-enviar` | 12-28 18:01 | secreto_tu_pero | 36 s | 1.359 | 39 % | 25 % | 0.9 | 8.2 | 1.359 vistas (24h) |
 | `2026-12-29-alguien-oro-por-ti` | 12-29 18:01 | no_es_casualidad | 31 s | 274 | 38 % | 33 % | 0.0 | 5.2 | 274 vistas (24h) |
-| `2026-12-30-doce-deseos` | 12-30 18:01 | promesa | 37 s | — | — | — | — | — | 889 vistas (1h) |
+| `2026-12-30-doce-deseos` | 12-30 18:01 | promesa | 37 s | — | — | — | — | — | 1.387 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
