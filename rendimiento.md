@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2027-01-01 12:15 · Videos medidos: 57 · Con dato de 24 h: 57 · Meta: 50.000 reproducciones en un video
+Última medición: 2027-01-01 18:01 · Videos medidos: 58 · Con dato de 24 h: 57 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-14-este-ano-te-dolio` con 214.617 reproducciones (medición 7d). Gancho: «No es casualidad que este año te haya dolido tanto.».
@@ -63,13 +63,14 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-22-los-que-se-quedaron` | 12-22 18:01 | no_es_casualidad | 36 s | 51.806 | 29 % | 57 % | 53.4 | 14.0 | 76.547 vistas (7d) |
 | `2026-12-23-ser-fuerte` | 12-23 18:01 | no_es_casualidad | 31 s | 1.669 | 35 % | 40 % | 16.2 | 13.3 | 1.798 vistas (7d) |
 | `2026-12-24-no-hubo-lugar` | 12-24 18:01 | no_es_casualidad | 35 s | 1.444 | 47 % | 32 % | 2.6 | 9.5 | 1.500 vistas (7d) |
-| `2026-12-25-no-hiciste-mucho` | 12-25 18:01 | afirmacion_contraria | 33 s | 1.346 | 65 % | 23 % | 9.3 | 3.4 | 1.380 vistas (72h) |
+| `2026-12-25-no-hiciste-mucho` | 12-25 18:01 | afirmacion_contraria | 33 s | 1.346 | 65 % | 23 % | 9.3 | 3.4 | 1.388 vistas (7d) |
 | `2026-12-26-nunca-haces-nada` | 12-26 18:01 | dialogo_herida | 29 s | 1.572 | 47 % | 28 % | 5.9 | 4.4 | 1.609 vistas (72h) |
 | `2026-12-27-con-quien-camino` | 12-27 18:01 | declaracion_primera_persona | 30 s | 2.635 | 46 % | 36 % | 28.7 | 12.0 | 2.819 vistas (72h) |
 | `2026-12-28-mensaje-sin-enviar` | 12-28 18:01 | secreto_tu_pero | 36 s | 1.359 | 39 % | 25 % | 0.9 | 8.2 | 1.386 vistas (72h) |
-| `2026-12-29-alguien-oro-por-ti` | 12-29 18:01 | no_es_casualidad | 31 s | 274 | 38 % | 33 % | 0.0 | 5.2 | 274 vistas (24h) |
+| `2026-12-29-alguien-oro-por-ti` | 12-29 18:01 | no_es_casualidad | 31 s | 274 | 38 % | 33 % | 0.0 | 5.2 | 304 vistas (72h) |
 | `2026-12-30-doce-deseos` | 12-30 18:01 | promesa | 37 s | 1.634 | 47 % | 34 % | 11.7 | 5.1 | 1.634 vistas (24h) |
 | `2026-12-31-el-abrazo-que-falta` | 12-31 12:01 | afirmacion_directa | 35 s | 1.598 | 34 % | 33 % | 8.1 | 10.2 | 1.598 vistas (24h) |
+| `2027-01-01-sin-ganas` | 01-01 18:01 | no_es_casualidad | 34 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -272,7 +273,8 @@ Sin datos todavía: reflexion.
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-09-ceguera-eleccion` (imagina: «Imagina elegir algo, que alguien lo cambie sin que lo notes… y que después expliques por qué lo elegiste.», salto 23 %). Mantén su forma salvo en la variable que se pruebe.
-- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2027-01-01-sin-ganas` prueba no_es_casualidad; `2027-01-02-rut-la-que-se-quedo` prueba frase_conocida_mal_entendida; `2027-01-03-job-algo-habras-hecho` prueba confesion_primera_persona; `2027-01-04-salmo-88-sin-final-feliz` prueba contraste_pero_tu. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-11-15-no-es-pereza` prueba lista_numerada; `2027-01-02-rut-la-que-se-quedo` prueba frase_conocida_mal_entendida; `2027-01-03-job-algo-habras-hecho` prueba confesion_primera_persona; `2027-01-04-salmo-88-sin-final-feliz` prueba contraste_pero_tu. No repitas esas pruebas.
+- **Esperando datos:** 2027-01-01-sin-ganas (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
